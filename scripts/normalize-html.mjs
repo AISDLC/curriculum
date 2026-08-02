@@ -127,7 +127,7 @@ function processFile(path) {
 
     if (CHECK_ONLY) { residualHtml++; out.push(line); continue; }
 
-    const md = turndown.turndown(line).trim();
+    const md = turndown.turndown(line).replace(/\u00a0/g, " ").trim();
     const before = textOfHtml(line);
     const after = textOfMarkdown(md);
     if (before !== after) {
