@@ -1,0 +1,997 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-02T13:43:06.847Z",
+  "files": [
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/product/62cf403b-5d24-4a98-810e-df3e7b17db3c-08vr",
+      "localPath": "assets/images/course-poster.jpg",
+      "kind": "course-poster",
+      "title": "AI-IRB Governance Certification™",
+      "ownerId": "62cf403b-5d24-4a98-810e-df3e7b17db3c",
+      "bytes": 379203,
+      "contentType": "image/jpeg",
+      "sha256": "7d3a55d62f430c6ff07ab271a43f5f234c3f33d97b7e71cb156c910c7bdb043c"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/product/62cf403b-5d24-4a98-810e-df3e7b17db3c-ewsv",
+      "localPath": "assets/images/favicon.png",
+      "kind": "course-customization",
+      "title": "favicon",
+      "ownerId": "62cf403b-5d24-4a98-810e-df3e7b17db3c",
+      "bytes": 133056,
+      "contentType": "image/png",
+      "sha256": "e2217c0d2fbf559c454372696725010bdf77ff0f52181e4fa0d6a12357fbd0f9"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/product/b9550c47-7821-4192-86e7-8fde58210752",
+      "localPath": "assets/images/instructor-headshot.jpg",
+      "kind": "course-customization",
+      "title": "instructorHeadshot",
+      "ownerId": "62cf403b-5d24-4a98-810e-df3e7b17db3c",
+      "bytes": 46193,
+      "contentType": "image/jpeg",
+      "sha256": "ec2a0591f876fb2fd2d2dc83c7bc8cd00e6c8091830e6547762743df812ae0bf"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/product/62cf403b-5d24-4a98-810e-df3e7b17db3c-ll7r",
+      "localPath": "assets/images/logo.png",
+      "kind": "course-customization",
+      "title": "logoImage",
+      "ownerId": "62cf403b-5d24-4a98-810e-df3e7b17db3c",
+      "bytes": 133056,
+      "contentType": "image/png",
+      "sha256": "e2217c0d2fbf559c454372696725010bdf77ff0f52181e4fa0d6a12357fbd0f9"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/category/025a1e68-fcf7-490f-8f44-e8d687f702ef",
+      "localPath": "assets/images/modules/01-introduction-to-ai-governance.webp",
+      "kind": "module-poster",
+      "title": "Introduction to AI Governance",
+      "ownerId": "025a1e68-fcf7-490f-8f44-e8d687f702ef",
+      "bytes": 610654,
+      "contentType": "image/webp",
+      "sha256": "9e51f5300a285d7720c189e8f490e7fe041d5ab8201d214765a0f143a4cc079b"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/a2813102-d2a4-4f14-baab-7ee609700ac1",
+      "localPath": "assets/images/items/01-welcome-to-the-course.webp",
+      "kind": "item-poster",
+      "title": "Welcome to the Course",
+      "ownerId": "a2813102-d2a4-4f14-baab-7ee609700ac1",
+      "bytes": 613438,
+      "contentType": "image/webp",
+      "sha256": "11e7fcc559eb50a38f59cb1e9b17d947c9c34f4c9ad53cd179360fb14af74fce"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/c7d25e31-ccdb-43ac-bb86-9f3ecfcc7867",
+      "localPath": "assets/images/items/02-about-your-instructor.webp",
+      "kind": "item-poster",
+      "title": "About Your Instructor",
+      "ownerId": "c7d25e31-ccdb-43ac-bb86-9f3ecfcc7867",
+      "bytes": 581716,
+      "contentType": "image/webp",
+      "sha256": "c2c1500d1f9fa16809d0cd86a8f1e2462e858f0b96f151cd62dcacef89fd475a"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/c6f767d4-a286-4ee0-aa69-f9a596a15c19",
+      "localPath": "assets/images/items/03-outline-and-objectives.webp",
+      "kind": "item-poster",
+      "title": "Outline and Objectives",
+      "ownerId": "c6f767d4-a286-4ee0-aa69-f9a596a15c19",
+      "bytes": 638182,
+      "contentType": "image/webp",
+      "sha256": "29cfddb007284ad987d49f560451a176fb62187bf40e811457611bfbc12c2df3"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/category/f392da69-c980-4956-a9ae-badda80f638d",
+      "localPath": "assets/images/modules/02-foundations-of-ethical-ai-governance.webp",
+      "kind": "module-poster",
+      "title": "Foundations of Ethical AI Governance",
+      "ownerId": "f392da69-c980-4956-a9ae-badda80f638d",
+      "bytes": 595916,
+      "contentType": "image/webp",
+      "sha256": "9a233ce5f48e9c1bc6b1dc9fd2c8a745bedde8feadb9fa02f4fc95a9aeda32e6"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/e827b285-747f-4622-9c89-0b60364887e1",
+      "localPath": "assets/audio/04-foundations-of-institutional-review-boards-irbs-for-ai-governance.mp3",
+      "kind": "audio",
+      "title": "Foundations of Institutional Review Boards (IRBs) for AI Governance",
+      "ownerId": "e827b285-747f-4622-9c89-0b60364887e1",
+      "bytes": 11726380,
+      "contentType": "audio/mpeg",
+      "sha256": "94f9ae4ed7fdf0bf7cecbcd43017e43313b03597f37452ffb9e450ca106d9823"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/e827b285-747f-4622-9c89-0b60364887e1/Chapter-1.pdf",
+      "localPath": "assets/materials/04-foundations-of-institutional-review-boards-irbs-for-ai-governance/01-chapter-1.pdf",
+      "kind": "material",
+      "title": "Chapter 1.pdf",
+      "ownerId": "e827b285-747f-4622-9c89-0b60364887e1",
+      "bytes": 87290,
+      "contentType": "application/pdf",
+      "sha256": "0e30f35863053524e3a52732b5eeac9c0778314c7d2d4930bcc8dd098ca4c7cd"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/e827b285-747f-4622-9c89-0b60364887e1/Chapter-1.docx",
+      "localPath": "assets/materials/04-foundations-of-institutional-review-boards-irbs-for-ai-governance/01-chapter-1.docx",
+      "kind": "material",
+      "title": "Chapter 1.docx",
+      "ownerId": "e827b285-747f-4622-9c89-0b60364887e1",
+      "bytes": 10364,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "9d1455cba0f22ab6add803835cddf16b4860893e07593ef8b229a32b211c5a3e"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/e827b285-747f-4622-9c89-0b60364887e1",
+      "localPath": "assets/images/items/04-foundations-of-institutional-review-boards-irbs-for-ai-governance.webp",
+      "kind": "item-poster",
+      "title": "Foundations of Institutional Review Boards (IRBs) for AI Governance",
+      "ownerId": "e827b285-747f-4622-9c89-0b60364887e1",
+      "bytes": 581222,
+      "contentType": "image/webp",
+      "sha256": "ecabd2ae04924da92ae7720a65c0ffa23486a8bad8cd943db53664583bdba0d0"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/7e0761ce-e0dd-45c3-bf4f-8164c862e0c6",
+      "localPath": "assets/audio/06-transforming-the-sdlc-for-the-ai-era.mp3",
+      "kind": "audio",
+      "title": "Transforming SDLC for the AI Era",
+      "ownerId": "7e0761ce-e0dd-45c3-bf4f-8164c862e0c6",
+      "bytes": 9409910,
+      "contentType": "audio/mpeg",
+      "sha256": "018cf86130480905242cd34ae1f69e316581b926f88d2340da8f192df3077efc"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/7e0761ce-e0dd-45c3-bf4f-8164c862e0c6/Chapter-2.docx",
+      "localPath": "assets/materials/06-transforming-the-sdlc-for-the-ai-era/01-chapter-2.docx",
+      "kind": "material",
+      "title": "Chapter 2.docx",
+      "ownerId": "7e0761ce-e0dd-45c3-bf4f-8164c862e0c6",
+      "bytes": 9543,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "261032fc44f3bc3432057813c7bff8760d5950c1539a5ca9701b71d60e1a5d8e"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/7e0761ce-e0dd-45c3-bf4f-8164c862e0c6/Chapter-2.pdf",
+      "localPath": "assets/materials/06-transforming-the-sdlc-for-the-ai-era/01-chapter-2.pdf",
+      "kind": "material",
+      "title": "Chapter 2.pdf",
+      "ownerId": "7e0761ce-e0dd-45c3-bf4f-8164c862e0c6",
+      "bytes": 71402,
+      "contentType": "application/pdf",
+      "sha256": "5cd4909d170cd022173e57772d91e4a233c13605754f53c773d979fdad078814"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/7e0761ce-e0dd-45c3-bf4f-8164c862e0c6",
+      "localPath": "assets/images/items/06-transforming-the-sdlc-for-the-ai-era.webp",
+      "kind": "item-poster",
+      "title": "Transforming the SDLC for the AI Era",
+      "ownerId": "7e0761ce-e0dd-45c3-bf4f-8164c862e0c6",
+      "bytes": 641914,
+      "contentType": "image/webp",
+      "sha256": "6e660730743f8446db626f10794ec36cda1949e3f59f82f020bf7c97863ebf52"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/cba64df8-d646-4832-90c4-5261fa3de167",
+      "localPath": "assets/audio/08-the-strategic-role-of-ai-in-organizations.mp3",
+      "kind": "audio",
+      "title": "The Strategic Role of AI in Organizations",
+      "ownerId": "cba64df8-d646-4832-90c4-5261fa3de167",
+      "bytes": 8683670,
+      "contentType": "audio/mpeg",
+      "sha256": "a1011184de703f47f42e8ef0cfc871bad2a7455935c9c2e812dd1f0c75314eaa"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/cba64df8-d646-4832-90c4-5261fa3de167/Chapter-3.docx",
+      "localPath": "assets/materials/08-the-strategic-role-of-ai-in-organizations/01-chapter-3.docx",
+      "kind": "material",
+      "title": "Chapter 3.docx",
+      "ownerId": "cba64df8-d646-4832-90c4-5261fa3de167",
+      "bytes": 9627,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "3e97845ac3f0d38065234f4808c2a51310d7e8e0ebbf2f231e4a63da98e661ed"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/cba64df8-d646-4832-90c4-5261fa3de167/Chapter-3.pdf",
+      "localPath": "assets/materials/08-the-strategic-role-of-ai-in-organizations/01-chapter-3.pdf",
+      "kind": "material",
+      "title": "Chapter 3.pdf",
+      "ownerId": "cba64df8-d646-4832-90c4-5261fa3de167",
+      "bytes": 71069,
+      "contentType": "application/pdf",
+      "sha256": "08a613c92a3a12e2fbefe751b434721cb1cea40cc3060ab186d947b309927bb9"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/cba64df8-d646-4832-90c4-5261fa3de167",
+      "localPath": "assets/images/items/08-the-strategic-role-of-ai-in-organizations.webp",
+      "kind": "item-poster",
+      "title": "The Strategic Role of AI in Organizations",
+      "ownerId": "cba64df8-d646-4832-90c4-5261fa3de167",
+      "bytes": 618674,
+      "contentType": "image/webp",
+      "sha256": "eebb0cfa2c30582691a6fd21d779aac0b731c80c45cb1f4bba8ae0dd35f8caec"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/6c18a104-20e9-4dc1-abe9-d64b91ced97b",
+      "localPath": "assets/audio/10-enhanced-business-gates-for-ai-governance.mp3",
+      "kind": "audio",
+      "title": "Enhanced Business Gates for AI Governance",
+      "ownerId": "6c18a104-20e9-4dc1-abe9-d64b91ced97b",
+      "bytes": 12311980,
+      "contentType": "audio/mpeg",
+      "sha256": "504973ce9051a4dd633b1aa415ef40425314c601bfac2c7d697cbe43fef0761a"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/6c18a104-20e9-4dc1-abe9-d64b91ced97b/Chapter-4.docx",
+      "localPath": "assets/materials/10-enhanced-business-gates-for-ai-governance/01-chapter-4.docx",
+      "kind": "material",
+      "title": "Chapter 4.docx",
+      "ownerId": "6c18a104-20e9-4dc1-abe9-d64b91ced97b",
+      "bytes": 10964,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "5cca93434c743483b21270c47ca15701132f7eab13fec7b2a1f0ef07a98dfb59"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/6c18a104-20e9-4dc1-abe9-d64b91ced97b/Chapter-4.pdf",
+      "localPath": "assets/materials/10-enhanced-business-gates-for-ai-governance/01-chapter-4.pdf",
+      "kind": "material",
+      "title": "Chapter 4.pdf",
+      "ownerId": "6c18a104-20e9-4dc1-abe9-d64b91ced97b",
+      "bytes": 100983,
+      "contentType": "application/pdf",
+      "sha256": "69c10b2c879dedbf21892979cbde8cddfd5d4c4075c59cf5c6f2dbe0eee190c3"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/6c18a104-20e9-4dc1-abe9-d64b91ced97b",
+      "localPath": "assets/images/items/10-enhanced-business-gates-for-ai-governance.webp",
+      "kind": "item-poster",
+      "title": "Enhanced Business Gates for AI Governance",
+      "ownerId": "6c18a104-20e9-4dc1-abe9-d64b91ced97b",
+      "bytes": 618674,
+      "contentType": "image/webp",
+      "sha256": "eebb0cfa2c30582691a6fd21d779aac0b731c80c45cb1f4bba8ae0dd35f8caec"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/3f021bf1-8636-44ec-b4da-f43172035ebd",
+      "localPath": "assets/audio/12-core-ethical-principles-for-ai-development.mp3",
+      "kind": "audio",
+      "title": "Core Ethical Principles for AI Development",
+      "ownerId": "3f021bf1-8636-44ec-b4da-f43172035ebd",
+      "bytes": 11735500,
+      "contentType": "audio/mpeg",
+      "sha256": "eb198c473568b2456b03b57541ac06419283a80bdfce0d316388889660086ee6"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/3f021bf1-8636-44ec-b4da-f43172035ebd/Chapter-5.docx",
+      "localPath": "assets/materials/12-core-ethical-principles-for-ai-development/01-chapter-5.docx",
+      "kind": "material",
+      "title": "Chapter 5.docx",
+      "ownerId": "3f021bf1-8636-44ec-b4da-f43172035ebd",
+      "bytes": 10486,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "c94907c9bf654d7d3e1ac8eb8f0939427dcfdc0ad2a9b960e958893cb26ae103"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/3f021bf1-8636-44ec-b4da-f43172035ebd/Chapter-5.pdf",
+      "localPath": "assets/materials/12-core-ethical-principles-for-ai-development/01-chapter-5.pdf",
+      "kind": "material",
+      "title": "Chapter 5.pdf",
+      "ownerId": "3f021bf1-8636-44ec-b4da-f43172035ebd",
+      "bytes": 85680,
+      "contentType": "application/pdf",
+      "sha256": "240d3cb4b4bf3b9558d2fcdb40125a15278c5ec77d5e6d110dac09757e9ed6df"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/3f021bf1-8636-44ec-b4da-f43172035ebd",
+      "localPath": "assets/images/items/12-core-ethical-principles-for-ai-development.webp",
+      "kind": "item-poster",
+      "title": "Core Ethical Principles for AI Development",
+      "ownerId": "3f021bf1-8636-44ec-b4da-f43172035ebd",
+      "bytes": 721464,
+      "contentType": "image/webp",
+      "sha256": "5ee04e1b8a0c4599489bc253c204e83641c411d63b0b0147d77799cb1050b635"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/ccdef9df-1dd6-4fca-aa66-6aa850f5d0f8",
+      "localPath": "assets/audio/14-risk-management-for-ai-systems.mp3",
+      "kind": "audio",
+      "title": "Risk Management for AI Systems",
+      "ownerId": "ccdef9df-1dd6-4fca-aa66-6aa850f5d0f8",
+      "bytes": 10714060,
+      "contentType": "audio/mpeg",
+      "sha256": "3deceee0b7e2a1322cf32286a7a6764fb086b438ffbb242bbbd7ed4c55b9b0f7"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/ccdef9df-1dd6-4fca-aa66-6aa850f5d0f8/Chapter-6.docx",
+      "localPath": "assets/materials/14-risk-management-for-ai-systems/01-chapter-6.docx",
+      "kind": "material",
+      "title": "Chapter 6.docx",
+      "ownerId": "ccdef9df-1dd6-4fca-aa66-6aa850f5d0f8",
+      "bytes": 10526,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "a3fa22f85a586bd01d0e8545b6299097c91911bb74ad37a50b4f672e6d1adac4"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/ccdef9df-1dd6-4fca-aa66-6aa850f5d0f8/Chapter-6.pdf",
+      "localPath": "assets/materials/14-risk-management-for-ai-systems/01-chapter-6.pdf",
+      "kind": "material",
+      "title": "Chapter 6.pdf",
+      "ownerId": "ccdef9df-1dd6-4fca-aa66-6aa850f5d0f8",
+      "bytes": 93703,
+      "contentType": "application/pdf",
+      "sha256": "8cd92701bc0e2cf00d63bd23b8c5f443b765e8bb003b19edf0f4976ec447bc83"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/ccdef9df-1dd6-4fca-aa66-6aa850f5d0f8",
+      "localPath": "assets/images/items/14-risk-management-for-ai-systems.webp",
+      "kind": "item-poster",
+      "title": "Risk Management for AI Systems",
+      "ownerId": "ccdef9df-1dd6-4fca-aa66-6aa850f5d0f8",
+      "bytes": 634984,
+      "contentType": "image/webp",
+      "sha256": "536a08e57762de46cbcf22310986ad91b064a3099ab7a7e61e7100a204618ac5"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/5f6c3f5c-3bea-4de2-b6d8-06647fcc21c9",
+      "localPath": "assets/audio/16-ai-irb-review-process-in-practice.mp3",
+      "kind": "audio",
+      "title": "AI-IRB Review Process in Practice",
+      "ownerId": "5f6c3f5c-3bea-4de2-b6d8-06647fcc21c9",
+      "bytes": 10410700,
+      "contentType": "audio/mpeg",
+      "sha256": "ae8d0d09b610847042bbb20d21ab0943a75a7ac27a7607a96e7e3204378b0686"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/5f6c3f5c-3bea-4de2-b6d8-06647fcc21c9/Chapter-7.pdf",
+      "localPath": "assets/materials/16-ai-irb-review-process-in-practice/01-chapter-7.pdf",
+      "kind": "material",
+      "title": "Chapter 7.pdf",
+      "ownerId": "5f6c3f5c-3bea-4de2-b6d8-06647fcc21c9",
+      "bytes": 78480,
+      "contentType": "application/pdf",
+      "sha256": "cfc23c5b6b0eb7f4c74a85d1c779c84e0647bb0d832665c892291c0bfa4ef19d"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/5f6c3f5c-3bea-4de2-b6d8-06647fcc21c9/Chapter-7.docx",
+      "localPath": "assets/materials/16-ai-irb-review-process-in-practice/01-chapter-7.docx",
+      "kind": "material",
+      "title": "Chapter 7.docx",
+      "ownerId": "5f6c3f5c-3bea-4de2-b6d8-06647fcc21c9",
+      "bytes": 10078,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "d73c4d50dfd3eec8ae7dcf78dffa3483fd843fa6011fc4128e24180199a31825"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/5f6c3f5c-3bea-4de2-b6d8-06647fcc21c9",
+      "localPath": "assets/images/items/16-ai-irb-review-process-in-practice.webp",
+      "kind": "item-poster",
+      "title": "AI-IRB Review Process in Practice",
+      "ownerId": "5f6c3f5c-3bea-4de2-b6d8-06647fcc21c9",
+      "bytes": 721464,
+      "contentType": "image/webp",
+      "sha256": "5ee04e1b8a0c4599489bc253c204e83641c411d63b0b0147d77799cb1050b635"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/be4ce3f8-97a0-477e-a76b-3f84548577d2",
+      "localPath": "assets/audio/18-case-studies-in-ai-governance-success.mp3",
+      "kind": "audio",
+      "title": "Case Studies in AI Governance Success",
+      "ownerId": "be4ce3f8-97a0-477e-a76b-3f84548577d2",
+      "bytes": 10305580,
+      "contentType": "audio/mpeg",
+      "sha256": "724b2d6ebbb1ef7d1ccc8159346b43b27ac53ca77420e7b609a8d6a8cda0ed52"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/be4ce3f8-97a0-477e-a76b-3f84548577d2/Chapter-8.docx",
+      "localPath": "assets/materials/18-case-studies-in-ai-governance-success/01-chapter-8.docx",
+      "kind": "material",
+      "title": "Chapter 8.docx",
+      "ownerId": "be4ce3f8-97a0-477e-a76b-3f84548577d2",
+      "bytes": 9928,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "eb566019b1369222441714a2a519cbfd5a61cf69940f6e16e25040712a3c6874"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/be4ce3f8-97a0-477e-a76b-3f84548577d2/Chapter-8.pdf",
+      "localPath": "assets/materials/18-case-studies-in-ai-governance-success/01-chapter-8.pdf",
+      "kind": "material",
+      "title": "Chapter 8.pdf",
+      "ownerId": "be4ce3f8-97a0-477e-a76b-3f84548577d2",
+      "bytes": 76532,
+      "contentType": "application/pdf",
+      "sha256": "1df38bd8958515fac27981e0db5d5447199e0f1a27ec3d2d03a240dd33185fbc"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/be4ce3f8-97a0-477e-a76b-3f84548577d2",
+      "localPath": "assets/images/items/18-case-studies-in-ai-governance-success.webp",
+      "kind": "item-poster",
+      "title": "Case Studies in AI Governance Success",
+      "ownerId": "be4ce3f8-97a0-477e-a76b-3f84548577d2",
+      "bytes": 607102,
+      "contentType": "image/webp",
+      "sha256": "c14719002faff98251c2a26d1633e6f696d0cce3165892b8c6ec6ae10bf0a9be"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/b5b78f43-5b87-40fa-9b3a-2b73d75e19b9",
+      "localPath": "assets/audio/20-building-organizational-capacity-for-ai-governance.mp3",
+      "kind": "audio",
+      "title": "Building Organizational Capacity for AI Governance",
+      "ownerId": "b5b78f43-5b87-40fa-9b3a-2b73d75e19b9",
+      "bytes": 10611820,
+      "contentType": "audio/mpeg",
+      "sha256": "6a628b1c4af593e13e478bcf6160645884c5585a04974475f09ccf0ef2ca9656"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/b5b78f43-5b87-40fa-9b3a-2b73d75e19b9/Chapter-9.docx",
+      "localPath": "assets/materials/20-building-organizational-capacity-for-ai-governance/01-chapter-9.docx",
+      "kind": "material",
+      "title": "Chapter 9.docx",
+      "ownerId": "b5b78f43-5b87-40fa-9b3a-2b73d75e19b9",
+      "bytes": 9964,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "8abf34aeb007f43d4f5566d7bc38af1c8365a31c62753948697e09384704500e"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/b5b78f43-5b87-40fa-9b3a-2b73d75e19b9/Chapter-9.pdf",
+      "localPath": "assets/materials/20-building-organizational-capacity-for-ai-governance/01-chapter-9.pdf",
+      "kind": "material",
+      "title": "Chapter 9.pdf",
+      "ownerId": "b5b78f43-5b87-40fa-9b3a-2b73d75e19b9",
+      "bytes": 82080,
+      "contentType": "application/pdf",
+      "sha256": "1d658cba37dcc17c64e1cf3529e08eddfa3c03c32e904dafbd00a79705565f30"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/b5b78f43-5b87-40fa-9b3a-2b73d75e19b9",
+      "localPath": "assets/images/items/20-building-organizational-capacity-for-ai-governance.webp",
+      "kind": "item-poster",
+      "title": "Building Organizational Capacity for AI Governance",
+      "ownerId": "b5b78f43-5b87-40fa-9b3a-2b73d75e19b9",
+      "bytes": 649318,
+      "contentType": "image/webp",
+      "sha256": "a8f397a3fb46bc6aa2f0cd1eae7e31a1f285041efa173c4ac5648b6755e84142"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/f904df3a-66ce-43ec-86d4-02fd83231dd2",
+      "localPath": "assets/audio/22-international-standards-and-regulations-for-ai.mp3",
+      "kind": "audio",
+      "title": "International Standards and Regulations for AI",
+      "ownerId": "f904df3a-66ce-43ec-86d4-02fd83231dd2",
+      "bytes": 11060620,
+      "contentType": "audio/mpeg",
+      "sha256": "87fec97db3bdb6c248368559b8b38549cac7585981237b71f509ba3c8d1cdf28"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/f904df3a-66ce-43ec-86d4-02fd83231dd2/Chapter-10.pdf",
+      "localPath": "assets/materials/22-international-standards-and-regulations-for-ai/01-chapter-10.pdf",
+      "kind": "material",
+      "title": "Chapter 10.pdf",
+      "ownerId": "f904df3a-66ce-43ec-86d4-02fd83231dd2",
+      "bytes": 103505,
+      "contentType": "application/pdf",
+      "sha256": "6bd697e453e5b7c25c8769d0942a1af6c487e24a2512a861b30a82a537ba9784"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/f904df3a-66ce-43ec-86d4-02fd83231dd2/Chapter-10.docx",
+      "localPath": "assets/materials/22-international-standards-and-regulations-for-ai/01-chapter-10.docx",
+      "kind": "material",
+      "title": "Chapter 10.docx",
+      "ownerId": "f904df3a-66ce-43ec-86d4-02fd83231dd2",
+      "bytes": 10511,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "79d2222c4b218030b1b8865fce1d8f9a63dc6ee7d880e34dae89e28c29e55731"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/f904df3a-66ce-43ec-86d4-02fd83231dd2",
+      "localPath": "assets/images/items/22-international-standards-and-regulations-for-ai.webp",
+      "kind": "item-poster",
+      "title": "International Standards and Regulations for AI",
+      "ownerId": "f904df3a-66ce-43ec-86d4-02fd83231dd2",
+      "bytes": 754186,
+      "contentType": "image/webp",
+      "sha256": "ef23793373e8bcfcf201f45cbf0d4aa6f4d4ec850201f6688edb5467e5d029bc"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/ad08d2c5-82df-42be-86b6-ddc55e09a1f5",
+      "localPath": "assets/audio/24-operationalizing-ai-irb-frameworks.mp3",
+      "kind": "audio",
+      "title": "Operationalizing AI-IRB Frameworks",
+      "ownerId": "ad08d2c5-82df-42be-86b6-ddc55e09a1f5",
+      "bytes": 9347030,
+      "contentType": "audio/mpeg",
+      "sha256": "9c49589cae16abc826659d1b0e27a8f977bbd805ef365a68bbebe078aeff25fb"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/ad08d2c5-82df-42be-86b6-ddc55e09a1f5/Chapter-11.pdf",
+      "localPath": "assets/materials/24-operationalizing-ai-irb-frameworks/01-chapter-11.pdf",
+      "kind": "material",
+      "title": "Chapter 11.pdf",
+      "ownerId": "ad08d2c5-82df-42be-86b6-ddc55e09a1f5",
+      "bytes": 79353,
+      "contentType": "application/pdf",
+      "sha256": "ed42793d8f3a03269fa7df63fa95ff755eac0b086690fe76a86cbdc9de16febe"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/ad08d2c5-82df-42be-86b6-ddc55e09a1f5/Chapter-11.docx",
+      "localPath": "assets/materials/24-operationalizing-ai-irb-frameworks/01-chapter-11.docx",
+      "kind": "material",
+      "title": "Chapter 11.docx",
+      "ownerId": "ad08d2c5-82df-42be-86b6-ddc55e09a1f5",
+      "bytes": 9772,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "434166e7120664057e9356cd156715c33572d13bc864c5ee35ef1023a0758c4a"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/ad08d2c5-82df-42be-86b6-ddc55e09a1f5",
+      "localPath": "assets/images/items/24-operationalizing-ai-irb-frameworks.webp",
+      "kind": "item-poster",
+      "title": "Operationalizing AI-IRB Frameworks",
+      "ownerId": "ad08d2c5-82df-42be-86b6-ddc55e09a1f5",
+      "bytes": 615392,
+      "contentType": "image/webp",
+      "sha256": "7bbae94d99ae5a66cd4c5276d312afc006a71af5e0ff655d816acaa2db4aba9c"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/a1fc3706-2099-40f9-a786-fa802551eb43",
+      "localPath": "assets/audio/26-leveraging-automation-for-governance.mp3",
+      "kind": "audio",
+      "title": "Leveraging Automation for Governance",
+      "ownerId": "a1fc3706-2099-40f9-a786-fa802551eb43",
+      "bytes": 10451020,
+      "contentType": "audio/mpeg",
+      "sha256": "99b0fbb90f367ec52af15cf36f7fec70d4c0f1c7ca3d74b1ca64328519647aa2"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/a1fc3706-2099-40f9-a786-fa802551eb43/Chapter-12.pdf",
+      "localPath": "assets/materials/26-leveraging-automation-for-governance/01-chapter-12.pdf",
+      "kind": "material",
+      "title": "Chapter 12.pdf",
+      "ownerId": "a1fc3706-2099-40f9-a786-fa802551eb43",
+      "bytes": 93752,
+      "contentType": "application/pdf",
+      "sha256": "a261512a1628c9a1fe65c4d8034483b3b9c7d595e245feef14545ee2b78803c1"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/a1fc3706-2099-40f9-a786-fa802551eb43/Chapter-12.docx",
+      "localPath": "assets/materials/26-leveraging-automation-for-governance/01-chapter-12.docx",
+      "kind": "material",
+      "title": "Chapter 12.docx",
+      "ownerId": "a1fc3706-2099-40f9-a786-fa802551eb43",
+      "bytes": 10295,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "90f944d3f1ad6fc5e0f066dfb8abc2904de3422dd8bf656b3ce87f6653c83916"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/a1fc3706-2099-40f9-a786-fa802551eb43",
+      "localPath": "assets/images/items/26-leveraging-automation-for-governance.webp",
+      "kind": "item-poster",
+      "title": "Leveraging Automation for Governance",
+      "ownerId": "a1fc3706-2099-40f9-a786-fa802551eb43",
+      "bytes": 672240,
+      "contentType": "image/webp",
+      "sha256": "7de7c90f15c16a408064262ab33a1decc14af059be5df536fdc98b5bb0ec6e48"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/9dd934b5-38b2-48a0-b131-3ffe1e17abb3",
+      "localPath": "assets/audio/28-preparing-submissions-for-ai-irb-approval.mp3",
+      "kind": "audio",
+      "title": "Preparing Submissions for AI-IRB Approval",
+      "ownerId": "9dd934b5-38b2-48a0-b131-3ffe1e17abb3",
+      "bytes": 12117580,
+      "contentType": "audio/mpeg",
+      "sha256": "e48363d33022abed02d7148e3ef72e52ed7318b08f80466ead604fe13647e081"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/9dd934b5-38b2-48a0-b131-3ffe1e17abb3/Chapter-13.pdf",
+      "localPath": "assets/materials/28-preparing-submissions-for-ai-irb-approval/01-chapter-13.pdf",
+      "kind": "material",
+      "title": "Chapter 13.pdf",
+      "ownerId": "9dd934b5-38b2-48a0-b131-3ffe1e17abb3",
+      "bytes": 85529,
+      "contentType": "application/pdf",
+      "sha256": "18de917bd22e302b16037ad5659a7ba03b8520c004b1e935ffa614fffd0add16"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/9dd934b5-38b2-48a0-b131-3ffe1e17abb3/Chapter-13.docx",
+      "localPath": "assets/materials/28-preparing-submissions-for-ai-irb-approval/01-chapter-13.docx",
+      "kind": "material",
+      "title": "Chapter 13.docx",
+      "ownerId": "9dd934b5-38b2-48a0-b131-3ffe1e17abb3",
+      "bytes": 10576,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "b7e9e72a0de36a940ef48a85ea4f4847221922e35107c50bdc4dc6b91a591c6e"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/9dd934b5-38b2-48a0-b131-3ffe1e17abb3",
+      "localPath": "assets/images/items/28-preparing-submissions-for-ai-irb-approval.webp",
+      "kind": "item-poster",
+      "title": "Preparing Submissions for AI-IRB Approval",
+      "ownerId": "9dd934b5-38b2-48a0-b131-3ffe1e17abb3",
+      "bytes": 695492,
+      "contentType": "image/webp",
+      "sha256": "4e93736265e92734c4ec628b537a9d2de8cb7d90fedde230649289061d1ed320"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/4462c978-c665-459c-b20d-dbb690bec8d1",
+      "localPath": "assets/audio/30-scaling-ai-governance-across-organizations.mp3",
+      "kind": "audio",
+      "title": "Scaling AI Governance Across Organizations",
+      "ownerId": "4462c978-c665-459c-b20d-dbb690bec8d1",
+      "bytes": 9419030,
+      "contentType": "audio/mpeg",
+      "sha256": "6004b790115bbec68f1313fb0e83d0019f252d44205f74979cc32e4421cf39ab"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/4462c978-c665-459c-b20d-dbb690bec8d1/Chapter-14.docx",
+      "localPath": "assets/materials/30-scaling-ai-governance-across-organizations/01-chapter-14.docx",
+      "kind": "material",
+      "title": "Chapter 14.docx",
+      "ownerId": "4462c978-c665-459c-b20d-dbb690bec8d1",
+      "bytes": 9859,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "26c4cb7fdf98d00a196e2856a80566e8726f8e0a3e11c1ff0a0dfc0ab5bd9f62"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/4462c978-c665-459c-b20d-dbb690bec8d1/Chapter-14.pdf",
+      "localPath": "assets/materials/30-scaling-ai-governance-across-organizations/01-chapter-14.pdf",
+      "kind": "material",
+      "title": "Chapter 14.pdf",
+      "ownerId": "4462c978-c665-459c-b20d-dbb690bec8d1",
+      "bytes": 79897,
+      "contentType": "application/pdf",
+      "sha256": "cc36b60996174d2a8dd0be1ea20310648294589825bff9c541c72886732708c4"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/4462c978-c665-459c-b20d-dbb690bec8d1",
+      "localPath": "assets/images/items/30-scaling-ai-governance-across-organizations.webp",
+      "kind": "item-poster",
+      "title": "Scaling AI Governance Across Organizations",
+      "ownerId": "4462c978-c665-459c-b20d-dbb690bec8d1",
+      "bytes": 643640,
+      "contentType": "image/webp",
+      "sha256": "56186f7d4ec7a003ceb07bd8b9916dd142b7d8924513ff2284545a0cc250ef81"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/a49e4d9b-c24f-40fc-8d1d-42b71f472a01",
+      "localPath": "assets/audio/32-building-public-trust-in-ai-systems.mp3",
+      "kind": "audio",
+      "title": "Building Public Trust in AI Systems",
+      "ownerId": "a49e4d9b-c24f-40fc-8d1d-42b71f472a01",
+      "bytes": 11498860,
+      "contentType": "audio/mpeg",
+      "sha256": "20698fcbde06b274e832dfc45f336ca9ef5d8fa0d6a0c111a79d4b99e30adc9d"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/a49e4d9b-c24f-40fc-8d1d-42b71f472a01/Chapter-15.docx",
+      "localPath": "assets/materials/32-building-public-trust-in-ai-systems/01-chapter-15.docx",
+      "kind": "material",
+      "title": "Chapter 15.docx",
+      "ownerId": "a49e4d9b-c24f-40fc-8d1d-42b71f472a01",
+      "bytes": 10554,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "69e5af3a9c2d081924b17131b92fc2f8e026d749679cf69f172918765959cb81"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/a49e4d9b-c24f-40fc-8d1d-42b71f472a01/Chapter-15.pdf",
+      "localPath": "assets/materials/32-building-public-trust-in-ai-systems/01-chapter-15.pdf",
+      "kind": "material",
+      "title": "Chapter 15.pdf",
+      "ownerId": "a49e4d9b-c24f-40fc-8d1d-42b71f472a01",
+      "bytes": 88322,
+      "contentType": "application/pdf",
+      "sha256": "32a367de3e8054aaf6e9ccbbee112b81f3f72b76a17a557ea1bcb72e904ac4a8"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/a49e4d9b-c24f-40fc-8d1d-42b71f472a01",
+      "localPath": "assets/images/items/32-building-public-trust-in-ai-systems.webp",
+      "kind": "item-poster",
+      "title": "Building Public Trust in AI Systems",
+      "ownerId": "a49e4d9b-c24f-40fc-8d1d-42b71f472a01",
+      "bytes": 596466,
+      "contentType": "image/webp",
+      "sha256": "908bc73e4a92803d6260a535ece72f95e7953c37e9a702f78b970ddc74273db3"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/f9ea6dc1-ac38-401d-a93c-3481c0b78520",
+      "localPath": "assets/audio/34-coaching-ethical-ai-leadership.mp3",
+      "kind": "audio",
+      "title": "Coaching Ethical AI Leadership",
+      "ownerId": "f9ea6dc1-ac38-401d-a93c-3481c0b78520",
+      "bytes": 10349260,
+      "contentType": "audio/mpeg",
+      "sha256": "f600fcf6941d6dc6f6fcc3424dd16e0eb3e4678f5141bdaee32be517c74e7e0d"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/f9ea6dc1-ac38-401d-a93c-3481c0b78520/Chapter-16.pdf",
+      "localPath": "assets/materials/34-coaching-ethical-ai-leadership/01-chapter-16.pdf",
+      "kind": "material",
+      "title": "Chapter 16.pdf",
+      "ownerId": "f9ea6dc1-ac38-401d-a93c-3481c0b78520",
+      "bytes": 93111,
+      "contentType": "application/pdf",
+      "sha256": "00663551be617b62ce922332596376347c93657fd81203e7039e7c103a200ece"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/f9ea6dc1-ac38-401d-a93c-3481c0b78520/Chapter-16.docx",
+      "localPath": "assets/materials/34-coaching-ethical-ai-leadership/01-chapter-16.docx",
+      "kind": "material",
+      "title": "Chapter 16.docx",
+      "ownerId": "f9ea6dc1-ac38-401d-a93c-3481c0b78520",
+      "bytes": 10075,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "3100b2027fd610eb4e8db4bfa118cff3eb96ecdb54e713ae6ac4ac34be92695a"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/f9ea6dc1-ac38-401d-a93c-3481c0b78520",
+      "localPath": "assets/images/items/34-coaching-ethical-ai-leadership.webp",
+      "kind": "item-poster",
+      "title": "Coaching Ethical AI Leadership",
+      "ownerId": "f9ea6dc1-ac38-401d-a93c-3481c0b78520",
+      "bytes": 641954,
+      "contentType": "image/webp",
+      "sha256": "d6e9ae13c9e60997061d36431eeee715fc576f7a35bb449c279f7733ab2c9e2e"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/d660c978-fde8-46be-be0a-9e9c6a5deb70",
+      "localPath": "assets/audio/36-ai-governance-in-emerging-markets.mp3",
+      "kind": "audio",
+      "title": "AI Governance in Emerging Markets",
+      "ownerId": "d660c978-fde8-46be-be0a-9e9c6a5deb70",
+      "bytes": 11196460,
+      "contentType": "audio/mpeg",
+      "sha256": "2e7ce6db075cab6e36b653581bf23c0d617dff56e12c13e26b62decfb3fcf92d"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/d660c978-fde8-46be-be0a-9e9c6a5deb70/Chapter-17.docx",
+      "localPath": "assets/materials/36-ai-governance-in-emerging-markets/01-chapter-17.docx",
+      "kind": "material",
+      "title": "Chapter 17.docx",
+      "ownerId": "d660c978-fde8-46be-be0a-9e9c6a5deb70",
+      "bytes": 10368,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "87bd5aa29a9b5ff929f8e110632fba5d9ce3981e0ef6f7bad692f5e8e1fabdc7"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/d660c978-fde8-46be-be0a-9e9c6a5deb70/Chapter-17.pdf",
+      "localPath": "assets/materials/36-ai-governance-in-emerging-markets/01-chapter-17.pdf",
+      "kind": "material",
+      "title": "Chapter 17.pdf",
+      "ownerId": "d660c978-fde8-46be-be0a-9e9c6a5deb70",
+      "bytes": 88434,
+      "contentType": "application/pdf",
+      "sha256": "9895810937d6fa0a813c9985d6b74b39a25705302c81db1ed52f91faf9d585c2"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/d660c978-fde8-46be-be0a-9e9c6a5deb70",
+      "localPath": "assets/images/items/36-ai-governance-in-emerging-markets.webp",
+      "kind": "item-poster",
+      "title": "AI Governance in Emerging Markets",
+      "ownerId": "d660c978-fde8-46be-be0a-9e9c6a5deb70",
+      "bytes": 739556,
+      "contentType": "image/webp",
+      "sha256": "4dc8f40086449bb52fb8c65c3cfd789615d74a4fdc7141d0125ef8823bda37cf"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/d8c58476-d9a8-4eb8-9513-6d83bee49678",
+      "localPath": "assets/audio/38-anticipating-the-future-of-ai-governance.mp3",
+      "kind": "audio",
+      "title": "Anticipating the Future of AI Governance",
+      "ownerId": "d8c58476-d9a8-4eb8-9513-6d83bee49678",
+      "bytes": 10495660,
+      "contentType": "audio/mpeg",
+      "sha256": "e2a5ca1b977533aa8da4bb47a8a1337c27d3747a4015083accaeb4ff45c3b62d"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/d8c58476-d9a8-4eb8-9513-6d83bee49678/Chapter-18.docx",
+      "localPath": "assets/materials/38-anticipating-the-future-of-ai-governance/01-chapter-18.docx",
+      "kind": "material",
+      "title": "Chapter 18.docx",
+      "ownerId": "d8c58476-d9a8-4eb8-9513-6d83bee49678",
+      "bytes": 10351,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "e1d3d39307aa0845128c233fc773c0d2782c2c23b33e031e858205f4e8502d99"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/d8c58476-d9a8-4eb8-9513-6d83bee49678/Chapter-18.pdf",
+      "localPath": "assets/materials/38-anticipating-the-future-of-ai-governance/01-chapter-18.pdf",
+      "kind": "material",
+      "title": "Chapter 18.pdf",
+      "ownerId": "d8c58476-d9a8-4eb8-9513-6d83bee49678",
+      "bytes": 95827,
+      "contentType": "application/pdf",
+      "sha256": "6440ffeb017858609aa3c21f93ea3b34c2b7fca1e55501efde465d4f6b8c71c9"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/d8c58476-d9a8-4eb8-9513-6d83bee49678",
+      "localPath": "assets/images/items/38-anticipating-the-future-of-ai-governance.webp",
+      "kind": "item-poster",
+      "title": "Anticipating the Future of AI Governance",
+      "ownerId": "d8c58476-d9a8-4eb8-9513-6d83bee49678",
+      "bytes": 706256,
+      "contentType": "image/webp",
+      "sha256": "36e5608b5191cfb2a6c13b3ee9dc09d4abaf38d7faa68b90038085aaab5d61e5"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/9dac13f1-4032-402d-9155-42cd53330912",
+      "localPath": "assets/audio/40-advanced-tools-for-ai-governance.mp3",
+      "kind": "audio",
+      "title": "Advanced Tools for AI Governance",
+      "ownerId": "9dac13f1-4032-402d-9155-42cd53330912",
+      "bytes": 11518060,
+      "contentType": "audio/mpeg",
+      "sha256": "1e30fba75120e4fa4acce43b12bf4517687e3c0b0cbe37e04beeabe8312b3b7c"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/9dac13f1-4032-402d-9155-42cd53330912/Chapter-19.docx",
+      "localPath": "assets/materials/40-advanced-tools-for-ai-governance/01-chapter-19.docx",
+      "kind": "material",
+      "title": "Chapter 19.docx",
+      "ownerId": "9dac13f1-4032-402d-9155-42cd53330912",
+      "bytes": 10548,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "9888120a6ee1ebeabe586decbbbfc137c707bfe0576baa430d405b3129378fc4"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/9dac13f1-4032-402d-9155-42cd53330912/Chapter-19.pdf",
+      "localPath": "assets/materials/40-advanced-tools-for-ai-governance/01-chapter-19.pdf",
+      "kind": "material",
+      "title": "Chapter 19.pdf",
+      "ownerId": "9dac13f1-4032-402d-9155-42cd53330912",
+      "bytes": 85331,
+      "contentType": "application/pdf",
+      "sha256": "153d3679ac86fc03db8102a90d41e9532166c9dba3e509e90c2221b15e7574e1"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/9dac13f1-4032-402d-9155-42cd53330912",
+      "localPath": "assets/images/items/40-advanced-tools-for-ai-governance.webp",
+      "kind": "item-poster",
+      "title": "Advanced Tools for AI Governance",
+      "ownerId": "9dac13f1-4032-402d-9155-42cd53330912",
+      "bytes": 737540,
+      "contentType": "image/webp",
+      "sha256": "c5ed2628dbcefff41ccea7ac39d89fd8d12fa7b3c125f585c36d1f277c62db49"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/audios/bbdff6ec-60d1-4829-9712-2727d403653b",
+      "localPath": "assets/audio/42-building-a-legacy-of-ethical-ai-leadership.mp3",
+      "kind": "audio",
+      "title": "Building a Legacy of Ethical AI Leadership",
+      "ownerId": "bbdff6ec-60d1-4829-9712-2727d403653b",
+      "bytes": 10204300,
+      "contentType": "audio/mpeg",
+      "sha256": "eedc68e03732ecf60666f5109b078b1a416ef7b78bb60a943db74aeac860fe21"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/bbdff6ec-60d1-4829-9712-2727d403653b/Chapter-20.pdf",
+      "localPath": "assets/materials/42-building-a-legacy-of-ethical-ai-leadership/01-chapter-20.pdf",
+      "kind": "material",
+      "title": "Chapter 20.pdf",
+      "ownerId": "bbdff6ec-60d1-4829-9712-2727d403653b",
+      "bytes": 80937,
+      "contentType": "application/pdf",
+      "sha256": "b54e0af28073f215cfde7c612eab010dc10cfd8ee83810a02f7ea1764043b3a4"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post-materials/bbdff6ec-60d1-4829-9712-2727d403653b/Chapter-20.docx",
+      "localPath": "assets/materials/42-building-a-legacy-of-ethical-ai-leadership/01-chapter-20.docx",
+      "kind": "material",
+      "title": "Chapter 20.docx",
+      "ownerId": "bbdff6ec-60d1-4829-9712-2727d403653b",
+      "bytes": 10176,
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "74e001c61bb5e3f7f5c373c3483838e50452475922d243e865871b6321ecb0c8"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/bbdff6ec-60d1-4829-9712-2727d403653b",
+      "localPath": "assets/images/items/42-building-a-legacy-of-ethical-ai-leadership.webp",
+      "kind": "item-poster",
+      "title": "Building a Legacy of Ethical AI Leadership",
+      "ownerId": "bbdff6ec-60d1-4829-9712-2727d403653b",
+      "bytes": 600324,
+      "contentType": "image/webp",
+      "sha256": "d2696c891201ed92c5a899f3d7c5a65f39e29f6cd5ecef89456573b8b0bcc116"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/category/640bd0ad-7672-4cee-81ae-cecfcfe58c00",
+      "localPath": "assets/images/modules/04-the-what-the-why-the-how.webp",
+      "kind": "module-poster",
+      "title": "The What, The Why, The How",
+      "ownerId": "640bd0ad-7672-4cee-81ae-cecfcfe58c00",
+      "bytes": 541718,
+      "contentType": "image/webp",
+      "sha256": "5b7415364404c664ff9ec9e2a6e2735004854de28bf03c210d74b2de63712246"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/6a67e42f-e3d5-423e-892b-fb75c6492ce7",
+      "localPath": "assets/images/items/54-the-what-tl-dr.webp",
+      "kind": "item-poster",
+      "title": "The What TL;DR",
+      "ownerId": "6a67e42f-e3d5-423e-892b-fb75c6492ce7",
+      "bytes": 603332,
+      "contentType": "image/webp",
+      "sha256": "ed9063fc309209fb78bfe263334520223ca5e50a90479c30b8a9405015555b29"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/61476fc6-79d2-4f92-af96-d2983c44c064",
+      "localPath": "assets/images/items/55-the-why-tl-dr.webp",
+      "kind": "item-poster",
+      "title": "The Why TL;DR",
+      "ownerId": "61476fc6-79d2-4f92-af96-d2983c44c064",
+      "bytes": 652456,
+      "contentType": "image/webp",
+      "sha256": "9f24a2125086774d9d8383b0d763d25d989ae1ee26f4a6e7c9c596d0488c2f67"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/5711cba5-184e-4078-a4eb-14b7a7123e7f",
+      "localPath": "assets/images/items/56-the-how-tl-dr.webp",
+      "kind": "item-poster",
+      "title": "The How TL;DR",
+      "ownerId": "5711cba5-184e-4078-a4eb-14b7a7123e7f",
+      "bytes": 620400,
+      "contentType": "image/webp",
+      "sha256": "3fbac0b911a416afb11790a4c5d38d7617eaa6d7e59d90511c4df875f37feb1e"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/category/10371a09-4435-4894-936f-531364e52ca1",
+      "localPath": "assets/images/modules/05-advanced-insights-and-next-steps.webp",
+      "kind": "module-poster",
+      "title": "Advanced Insights and Next Steps",
+      "ownerId": "10371a09-4435-4894-936f-531364e52ca1",
+      "bytes": 701390,
+      "contentType": "image/webp",
+      "sha256": "fa57176c589f94157c7d56ac0046c9f8060a24cb573f5a77d7a9956221b8f43a"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/b4ad98bd-3afe-42e6-9706-a4a93a090300",
+      "localPath": "assets/images/items/57-advanced-tips.webp",
+      "kind": "item-poster",
+      "title": "Advanced Tips",
+      "ownerId": "b4ad98bd-3afe-42e6-9706-a4a93a090300",
+      "bytes": 467944,
+      "contentType": "image/webp",
+      "sha256": "139b29492c126140116d62ff7fafc8b15b45d32de2f4e7e5dae403c70d4f6db4"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/4a5abb2c-6d81-4cf2-b6c9-4b860080dae8",
+      "localPath": "assets/images/items/58-going-beyond-this-course.webp",
+      "kind": "item-poster",
+      "title": "Going Beyond this Course",
+      "ownerId": "4a5abb2c-6d81-4cf2-b6c9-4b860080dae8",
+      "bytes": 667498,
+      "contentType": "image/webp",
+      "sha256": "9c28ada28f1ffbb54a2ecf8312d21aa1defa99a60ca3fa35e0d61765d4439a8d"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/category/358fa433-27ad-4f7f-88f7-5e365fe8d9a2",
+      "localPath": "assets/images/modules/06-course-wrap-up-and-resources.webp",
+      "kind": "module-poster",
+      "title": "Course Wrap-Up and Resources",
+      "ownerId": "358fa433-27ad-4f7f-88f7-5e365fe8d9a2",
+      "bytes": 563608,
+      "contentType": "image/webp",
+      "sha256": "f95457f53e1df4e5a64d8403eb9e16e5d338404b20cf99f0a8711b2e7a96bff1"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/049cb0d3-b699-4c27-8803-c9ef18bfee5c",
+      "localPath": "assets/images/items/59-wrapping-things-up.webp",
+      "kind": "item-poster",
+      "title": "Wrapping Things Up",
+      "ownerId": "049cb0d3-b699-4c27-8803-c9ef18bfee5c",
+      "bytes": 526906,
+      "contentType": "image/webp",
+      "sha256": "2da26665766a3db4ff41bdc6e4bdc998d6fd6f6ba3ec178edd51ca018ffba0cf"
+    },
+    {
+      "sourceUrl": "https://cdn.courses.apisystem.tech/memberships/mFRWozaZIly4J7v0E4Sq/post/9732bb2a-00cc-4f6e-a36c-dfdf6e2357fb",
+      "localPath": "assets/images/items/60-resources.webp",
+      "kind": "item-poster",
+      "title": "Resources",
+      "ownerId": "9732bb2a-00cc-4f6e-a36c-dfdf6e2357fb",
+      "bytes": 710570,
+      "contentType": "image/webp",
+      "sha256": "65f2869e1c576b92699e8f6125c6a90aa82d8ceb4f2ac6146654928c1939535e"
+    }
+  ],
+  "completedAt": "2026-08-02T13:53:06.501Z"
+}
