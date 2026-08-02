@@ -18,11 +18,13 @@ source_updated_at: "2025-04-10T13:09:55.000Z"
 
 ### Pass message
 
-<p><strong>Excellent Work!</strong><br>Your answers show a deep appreciation of how organizations and leaders can instill ethical principles into AI for lasting impact. From mentorship initiatives to cross-sector collaboration, you’ve demonstrated a strong grasp of strategies that ensure AI benefits society while upholding its values.</p><h2></h2>
+**Excellent Work!**  
+Your answers show a deep appreciation of how organizations and leaders can instill ethical principles into AI for lasting impact. From mentorship initiatives to cross-sector collaboration, you’ve demonstrated a strong grasp of strategies that ensure AI benefits society while upholding its values.
 
 ### Fail message
 
-<p><strong>Thank You for Completing the Quiz.</strong><br>Your score suggests revisiting core themes—especially around embedding ethics in day-to-day AI design, the importance of mentoring new leaders, and why broad stakeholder collaboration matters. Revisit Lesson 20’s focus on long-term, human-centric AI leadership, then retake the quiz to reinforce these key insights.</p>
+**Thank You for Completing the Quiz.**  
+Your score suggests revisiting core themes—especially around embedding ethics in day-to-day AI design, the importance of mentoring new leaders, and why broad stakeholder collaboration matters. Revisit Lesson 20’s focus on long-term, human-centric AI leadership, then retake the quiz to reinforce these key insights.
 
 ## Questions and answer key
 
@@ -37,7 +39,16 @@ Type: multiple
 
 **Explanation**
 
-<p><strong>Correct Answers:</strong> B, C<br><strong>Explanation:</strong></p><ul><li><p><strong>B</strong>. Leaders’ AI strategies can create enduring social outcomes (positive or negative).</p></li><li><p><strong>C</strong>. Early emphasis on ethics helps stave off future crises and fosters robust innovation.</p></li><li><p><strong>A</strong>. Ethics is vital even in early AI development, not only once systems are advanced.</p></li><li><p><strong>D</strong>. Overlooking ethics often leads to reputational or regulatory problems.</p></li></ul>
+**Correct Answers:** B, C  
+**Explanation:**
+
+-   **B**. Leaders’ AI strategies can create enduring social outcomes (positive or negative).
+    
+-   **C**. Early emphasis on ethics helps stave off future crises and fosters robust innovation.
+    
+-   **A**. Ethics is vital even in early AI development, not only once systems are advanced.
+    
+-   **D**. Overlooking ethics often leads to reputational or regulatory problems.
 
 ### 2. Which principles commonly underpin “ethical AI” frameworks?
 
@@ -50,7 +61,16 @@ Type: multiple
 
 **Explanation**
 
-<p><strong>Correct Answers:</strong> A, C, D<br><strong>Explanation:</strong></p><ul><li><p><strong>A</strong>. AI must avoid discriminatory patterns or biased training sets.</p></li><li><p><strong>C</strong>. Clear, understandable processes build user trust in AI outcomes.</p></li><li><p><strong>D</strong>. Someone must be answerable for decisions or harms caused by AI systems.</p></li><li><p><strong>B</strong>. Unchecked coding can yield unethical or unsafe solutions.</p></li></ul>
+**Correct Answers:** A, C, D  
+**Explanation:**
+
+-   **A**. AI must avoid discriminatory patterns or biased training sets.
+    
+-   **C**. Clear, understandable processes build user trust in AI outcomes.
+    
+-   **D**. Someone must be answerable for decisions or harms caused by AI systems.
+    
+-   **B**. Unchecked coding can yield unethical or unsafe solutions.
 
 ### 3. What long-term role do leaders have in forging an ethical AI legacy?
 
@@ -63,7 +83,16 @@ Type: multiple
 
 **Explanation**
 
-<p><strong>Correct Answers:</strong> B, D<br><strong>Explanation:</strong></p><ul><li><p><strong>B</strong>. Leaders embed ethics in strategic planning so it becomes part of the company’s fabric.</p></li><li><p><strong>D</strong>. Mentoring the next generation fosters continuity in responsible AI.</p></li><li><p><strong>A</strong>. Delegating tough moral calls often leads to inadequate ethical alignment.</p></li><li><p><strong>C</strong>. Short-term profits alone risk ignoring societal consequences.</p></li></ul>
+**Correct Answers:** B, D  
+**Explanation:**
+
+-   **B**. Leaders embed ethics in strategic planning so it becomes part of the company’s fabric.
+    
+-   **D**. Mentoring the next generation fosters continuity in responsible AI.
+    
+-   **A**. Delegating tough moral calls often leads to inadequate ethical alignment.
+    
+-   **C**. Short-term profits alone risk ignoring societal consequences.
 
 ### 4. To “inspire future generations,” which educational or outreach method could be most impactful?
 
@@ -76,7 +105,16 @@ Type: multiple
 
 **Explanation**
 
-<p><strong>Correct Answers:</strong> A, C<br><strong>Explanation:</strong></p><ul><li><p><strong>A</strong>. Practical sessions let youth grapple with AI complexities and propose ethical solutions.</p></li><li><p><strong>C</strong>. Real stories of ethical lapses (and successes) exemplify consequences, teaching potent lessons.</p></li><li><p><strong>B</strong>. Concealing mistakes prevents communal learning from past errors.</p></li><li><p><strong>D</strong>. Purely technical lessons ignore crucial value-based decision-making.</p></li></ul><p></p>
+**Correct Answers:** A, C  
+**Explanation:**
+
+-   **A**. Practical sessions let youth grapple with AI complexities and propose ethical solutions.
+    
+-   **C**. Real stories of ethical lapses (and successes) exemplify consequences, teaching potent lessons.
+    
+-   **B**. Concealing mistakes prevents communal learning from past errors.
+    
+-   **D**. Purely technical lessons ignore crucial value-based decision-making.
 
 ### 5. How can organizations embed ethical principles into their AI development processes?
 
@@ -89,7 +127,16 @@ Type: multiple
 
 **Explanation**
 
-<p><strong>Correct Answers:</strong> A, C<br><strong>Explanation:</strong></p><ul><li><p><strong>A</strong>. Considering ethical impacts early guides more conscientious design choices.</p></li><li><p><strong>C</strong>. Ongoing monitoring keeps AI in compliance with evolving norms and user needs.</p></li><li><p><strong>B</strong>. Input from users and communities is crucial for capturing real-life impacts.</p></li><li><p><strong>D</strong>. Post-launch checks alone can be too late for preventing significant harm.</p></li></ul>
+**Correct Answers:** A, C  
+**Explanation:**
+
+-   **A**. Considering ethical impacts early guides more conscientious design choices.
+    
+-   **C**. Ongoing monitoring keeps AI in compliance with evolving norms and user needs.
+    
+-   **B**. Input from users and communities is crucial for capturing real-life impacts.
+    
+-   **D**. Post-launch checks alone can be too late for preventing significant harm.
 
 ### 6. Which challenge(s) often hinder the cultivation of ethical AI leadership within an organization?
 
@@ -102,7 +149,16 @@ Type: multiple
 
 **Explanation**
 
-<p><strong>Correct Answers:</strong> A, C, D<br><strong>Explanation:</strong></p><ul><li><p><strong>A</strong>. Regulatory and ethical structures can struggle to keep up with new AI capabilities.</p></li><li><p><strong>C</strong>. Time-to-market demands sometimes override thorough risk evaluations.</p></li><li><p><strong>D</strong>. Lack of cross-functional communication often hampers balanced AI governance.</p></li><li><p><strong>B</strong>. Ethical norms vary widely across cultures, so it’s rarely one-size-fits-all globally.</p></li></ul>
+**Correct Answers:** A, C, D  
+**Explanation:**
+
+-   **A**. Regulatory and ethical structures can struggle to keep up with new AI capabilities.
+    
+-   **C**. Time-to-market demands sometimes override thorough risk evaluations.
+    
+-   **D**. Lack of cross-functional communication often hampers balanced AI governance.
+    
+-   **B**. Ethical norms vary widely across cultures, so it’s rarely one-size-fits-all globally.
 
 ### 7. What organizational strategies support building a sustainable ethical AI legacy?
 
@@ -115,7 +171,16 @@ Type: multiple
 
 **Explanation**
 
-<p><strong>Correct Answers:</strong> A, C, D<br><strong>Explanation:</strong></p><ul><li><p><strong>A</strong>. Mentorship cultivates next-generation leaders with a strong moral compass.</p></li><li><p><strong>C</strong>. Multi-expert committees ensure balanced oversight, from design to deployment.</p></li><li><p><strong>D</strong>. Regular user and community input reveals potential ethical misalignments early.</p></li><li><p><strong>B</strong>. Opacity can breed mistrust and hamper detection of ethical breaches.</p></li></ul>
+**Correct Answers:** A, C, D  
+**Explanation:**
+
+-   **A**. Mentorship cultivates next-generation leaders with a strong moral compass.
+    
+-   **C**. Multi-expert committees ensure balanced oversight, from design to deployment.
+    
+-   **D**. Regular user and community input reveals potential ethical misalignments early.
+    
+-   **B**. Opacity can breed mistrust and hamper detection of ethical breaches.
 
 ### 8. Which methods help leaders align AI innovations with “human-centric” principles?
 
@@ -128,7 +193,16 @@ Type: multiple
 
 **Explanation**
 
-<p><strong>Correct Answers:</strong> B, C<br><strong>Explanation:</strong></p><ul><li><p><strong>B</strong>. Inclusive dialogues catch issues that homogeneous design teams might miss.</p></li><li><p><strong>C</strong>. By embedding moral values into design, solutions reflect user welfare.</p></li><li><p><strong>A</strong>. Focusing purely on profits can overshadow user needs or public interest.</p></li><li><p><strong>D</strong>. Knowledge of only technical methods neglects ethical reflections.</p></li></ul>
+**Correct Answers:** B, C  
+**Explanation:**
+
+-   **B**. Inclusive dialogues catch issues that homogeneous design teams might miss.
+    
+-   **C**. By embedding moral values into design, solutions reflect user welfare.
+    
+-   **A**. Focusing purely on profits can overshadow user needs or public interest.
+    
+-   **D**. Knowledge of only technical methods neglects ethical reflections.
 
 ### 9. Why is collaboration across sectors essential to building an enduring ethical AI legacy?
 
@@ -141,7 +215,16 @@ Type: multiple
 
 **Explanation**
 
-<p><strong>Correct Answers:</strong> B, D<br><strong>Explanation:</strong></p><ul><li><p><strong>B</strong>. Government, research institutions, and public advocates add vital checks on corporate-led AI.</p></li><li><p><strong>D</strong>. When more voices weigh in, governance structures become sturdier and more aligned with public interest.</p></li><li><p><strong>A</strong>. Ethical standards formed unilaterally by a single group can lack legitimacy.</p></li><li><p><strong>C</strong>. Collaboration typically clarifies roles, not necessarily complicating them.</p></li></ul>
+**Correct Answers:** B, D  
+**Explanation:**
+
+-   **B**. Government, research institutions, and public advocates add vital checks on corporate-led AI.
+    
+-   **D**. When more voices weigh in, governance structures become sturdier and more aligned with public interest.
+    
+-   **A**. Ethical standards formed unilaterally by a single group can lack legitimacy.
+    
+-   **C**. Collaboration typically clarifies roles, not necessarily complicating them.
 
 ### 10. Looking ahead, how might leaders best ensure their ethical AI efforts endure beyond their tenure?
 
@@ -154,4 +237,13 @@ Type: multiple
 
 **Explanation**
 
-<p><strong>Correct Answers:</strong> B, D<br><strong>Explanation:</strong></p><ul><li><p><strong>B</strong>. Institutionalizing ethics norms in everyday workflows and staff development sustains them long-term.</p></li><li><p><strong>D</strong>. Written, transparent guidelines and records help future leaders replicate (and refine) best practices.</p></li><li><p><strong>A</strong>. Constant redrafting might undermine stable, consistent ethics policies.</p></li><li><p><strong>C</strong>. Suppressing criticism can hamper improvements and damage stakeholder trust.</p></li></ul>
+**Correct Answers:** B, D  
+**Explanation:**
+
+-   **B**. Institutionalizing ethics norms in everyday workflows and staff development sustains them long-term.
+    
+-   **D**. Written, transparent guidelines and records help future leaders replicate (and refine) best practices.
+    
+-   **A**. Constant redrafting might undermine stable, consistent ethics policies.
+    
+-   **C**. Suppressing criticism can hamper improvements and damage stakeholder trust.

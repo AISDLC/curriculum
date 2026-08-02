@@ -1,0 +1,16 @@
+{
+  "name": "aisdlc-curriculum",
+  "version": "2.0.0",
+  "description": "AI-SDLC Institute curriculum corpus and tooling",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AISDLC/curriculum.git"
+  },
+  "license": "CC-BY-SA-4.0",
+  "type": "module",
+  "private": "true",
+  "dependencies": {
+    "turndown": "7.2.4"
+  }
+}

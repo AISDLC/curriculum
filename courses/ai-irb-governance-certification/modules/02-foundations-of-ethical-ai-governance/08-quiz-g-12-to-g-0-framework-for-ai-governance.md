@@ -18,11 +18,15 @@ source_updated_at: "2025-04-10T13:09:55.000Z"
 
 ### Pass message
 
-<p><strong>Congratulations on passing!</strong><br>Your depth of understanding about the G-12 to G-0 framework and enhanced business gates indicates a strong grasp of structured AI governance. Continue to apply these principles to drive ethically sound and strategically aligned AI initiatives in your ongoing work.</p>
+**Congratulations on passing!**  
+Your depth of understanding about the G-12 to G-0 framework and enhanced business gates indicates a strong grasp of structured AI governance. Continue to apply these principles to drive ethically sound and strategically aligned AI initiatives in your ongoing work.
 
 ### Fail message
 
-<p><strong>Thank you for completing the quiz.</strong><br>Your answers suggest revisiting certain stages of the G-12 to G-0 framework—particularly data governance, risk assessment, and oversight mechanisms. Review the lesson materials and retake the quiz to strengthen your understanding of how structured decision-making checkpoints can lead to responsible AI deployment. Each attempt refines your expertise on the ethical integration of advanced technologies.</p><div class="mb-2 flex gap-3 empty:hidden -ml-2"><div class="items-center justify-start rounded-xl p-1 flex"><div class="flex items-center"><div class="flex"></div><div class="flex items-center pb-0"><p>o1-pro</p></div></div></div></div><div class="pr-2 lg:pr-0"></div><div class="mt-3 w-full empty:hidden"><div class="text-center"></div></div><div class="fixed right-0 z-10 translate-y-[calc(-1*var(--screen-keyboard-height,env(keyboard-inset-height,0px)))] [transition:left_400ms_var(--panel-animation-easing,ease),width_400ms_var(--panel-animation-easing,ease),transform_400ms_var(--panel-animation-easing,ease),bottom_400ms_var(--panel-animation-easing,ease)] keyboard-open:bottom-[var(--svh-difference,0)] focus-view-open:z-[9] bottom-0 left-0 w-[--thread-width] sidebar-open-and-pinned:left-[--screen-sidebar-min-width]"><div class="w-full" data-panel-row-type="footer"><div class="_footer_1ev8m_402"><div data-testid="bar-container-default" class="z-10 flex flex-col gap-bar"><div bar-type="secondary" data-testid="bar-default" class="grid gap-bar absolute bottom-[var(--composer-bar-height)] w-full pb-1"><div class="mb-2 flex flex-col gap-2 empty:hidden z-20"></div></div><div bar-type="primary" data-testid="bar-composer-bar" class="gap-bar _primary_sbmq2_45 has-thread-error:bg-token-main-surface-primary has-thread-error:pt-8"><div class="flex justify-center"></div><div class="relative flex h-full max-w-full flex-1 flex-col"><div class="group relative flex w-full items-center"><div class="w-full"><div id="composer-background" class="flex w-full cursor-text flex-col rounded-3xl px-2.5 py-1 transition-colors contain-inline-size backdrop-blur-2xl no-transparency:backdrop-blur-none bg-token-composer-surface"><div class="flex min-h-[44px] items-start pl-2"><div class="min-w-0 max-w-full flex-1"><div class=""><div class="_prosemirror-parent_cy42l_1 text-token-text-primary max-h-[25dvh] max-h-52 overflow-auto default-browser"><div contenteditable="true" translate="no" class="ProseMirror" id="prompt-textarea" data-virtualkeyboard="true"></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+**Thank you for completing the quiz.**  
+Your answers suggest revisiting certain stages of the G-12 to G-0 framework—particularly data governance, risk assessment, and oversight mechanisms. Review the lesson materials and retake the quiz to strengthen your understanding of how structured decision-making checkpoints can lead to responsible AI deployment. Each attempt refines your expertise on the ethical integration of advanced technologies.
+
+o1-pro
 
 ## Questions and answer key
 
@@ -37,7 +41,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: A</strong><br><strong>Explanation:</strong> The G-12 to G-0 framework lays out a series of descending gates—each gate representing a decision-making checkpoint—to ensure AI initiatives are managed ethically and strategically, from early planning to ongoing oversight.</p>
+**Correct Answer: A**  
+**Explanation:** The G-12 to G-0 framework lays out a series of descending gates—each gate representing a decision-making checkpoint—to ensure AI initiatives are managed ethically and strategically, from early planning to ongoing oversight.
 
 ### 2. During which gate would an organization most likely focus on aligning the AI project’s objectives with the company’s broader mission?
 
@@ -50,7 +55,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> G-11 is dedicated to ensuring strategic alignment, meaning the AI project’s goals and the organization’s larger mission/vision are carefully assessed before proceeding with further development.</p>
+**Correct Answer: B**  
+**Explanation:** G-11 is dedicated to ensuring strategic alignment, meaning the AI project’s goals and the organization’s larger mission/vision are carefully assessed before proceeding with further development.
 
 ### 3. In the risk assessment phase (G-10), organizations should:
 
@@ -63,7 +69,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> G-10 is designed to proactively evaluate and address multiple categories of risk—technical, operational, and reputational—ensuring the AI project is robust and resilient under various potential scenarios.</p>
+**Correct Answer: B**  
+**Explanation:** G-10 is designed to proactively evaluate and address multiple categories of risk—technical, operational, and reputational—ensuring the AI project is robust and resilient under various potential scenarios.
 
 ### 4. What is the main goal of G-9: Data Governance within the G-12 to G-0 framework?
 
@@ -76,7 +83,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: D</strong><br><strong>Explanation:</strong> G-9 focuses on creating responsible data practices, aligning with privacy regulations (e.g., GDPR) and safeguarding stakeholder trust by enforcing transparent and lawful data handling.</p>
+**Correct Answer: D**  
+**Explanation:** G-9 focuses on creating responsible data practices, aligning with privacy regulations (e.g., GDPR) and safeguarding stakeholder trust by enforcing transparent and lawful data handling.
 
 ### 5. At which gate do teams primarily engage diverse stakeholders—such as employees, users, and community members—to refine an AI project’s direction?
 
@@ -89,7 +97,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: A</strong><br><strong>Explanation:</strong> G-8 is about stakeholder engagement, ensuring that varied perspectives are integrated into the project design and implementation, which promotes broader buy-in and more ethically sound solutions.</p>
+**Correct Answer: A**  
+**Explanation:** G-8 is about stakeholder engagement, ensuring that varied perspectives are integrated into the project design and implementation, which promotes broader buy-in and more ethically sound solutions.
 
 ### 6. Which activity is most critical in G-6: Testing and Validation?
 
@@ -102,7 +111,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> G-6 emphasizes thorough validation to confirm that the AI model meets predefined performance and ethical standards, including testing in edge cases where biases or vulnerabilities might emerge.</p>
+**Correct Answer: C**  
+**Explanation:** G-6 emphasizes thorough validation to confirm that the AI model meets predefined performance and ethical standards, including testing in edge cases where biases or vulnerabilities might emerge.
 
 ### 7. Which statement about the G-5 gate (Deployment Strategy) is most accurate?
 
@@ -115,7 +125,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: D</strong><br><strong>Explanation:</strong> G-5 involves detailed planning to ensure successful AI implementation, encompassing resource management, user training, and strategies for effective adoption, all of which are integral to smooth deployment.</p>
+**Correct Answer: D**  
+**Explanation:** G-5 involves detailed planning to ensure successful AI implementation, encompassing resource management, user training, and strategies for effective adoption, all of which are integral to smooth deployment.
 
 ### 8. What is the key focus of G-3: Performance Monitoring after the AI system goes live?
 
@@ -128,7 +139,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> G-3 requires that organizations define and track Key Performance Indicators (KPIs) or metrics, enabling them to detect issues and optimize the AI system over its operational lifespan.</p>
+**Correct Answer: B**  
+**Explanation:** G-3 requires that organizations define and track Key Performance Indicators (KPIs) or metrics, enabling them to detect issues and optimize the AI system over its operational lifespan.
 
 ### 9. Which aspect of iterative improvement (G-1) helps maintain an AI system’s relevance and reliability?
 
@@ -141,7 +153,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> G-1 underscores iterative refinement: teams must revisit and enhance the AI system over time, integrating new insights and continuous feedback to preserve the system’s efficacy and ethical viability.</p>
+**Correct Answer: C**  
+**Explanation:** G-1 underscores iterative refinement: teams must revisit and enhance the AI system over time, integrating new insights and continuous feedback to preserve the system’s efficacy and ethical viability.
 
 ### 10. In G-0 (Continuous Oversight), organizations ensure:
 
@@ -154,4 +167,5 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: D</strong><br><strong>Explanation:</strong> G-0 involves perpetual governance and periodic evaluations of the AI system, ensuring long-term alignment with ethical standards, regulations, and organizational objectives.</p>
+**Correct Answer: D**  
+**Explanation:** G-0 involves perpetual governance and periodic evaluations of the AI system, ensuring long-term alignment with ethical standards, regulations, and organizational objectives.

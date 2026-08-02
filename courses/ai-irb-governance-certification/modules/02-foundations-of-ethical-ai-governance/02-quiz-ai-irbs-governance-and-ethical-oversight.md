@@ -18,11 +18,13 @@ source_updated_at: "2025-04-10T13:09:55.000Z"
 
 ### Pass message
 
-<p><strong>Congratulations on passing the quiz!</strong><br>You’ve demonstrated a solid understanding of key concepts around Institutional Review Boards for AI Governance. Keep this momentum going as you dive deeper into the next chapters. Your insights into ethical oversight and responsible AI development will help shape a more trustworthy, transparent AI future.</p>
+**Congratulations on passing the quiz!**  
+You’ve demonstrated a solid understanding of key concepts around Institutional Review Boards for AI Governance. Keep this momentum going as you dive deeper into the next chapters. Your insights into ethical oversight and responsible AI development will help shape a more trustworthy, transparent AI future.
 
 ### Fail message
 
-<p><strong>Thank you for completing the quiz.</strong><br>Although your score did not meet the passing threshold this time, don’t be discouraged. Take a moment to review the chapter materials—paying special attention to historical IRB foundations, ethical oversight processes, and the role of AI-IRBs. Once you feel ready, come back and try again. Each attempt is a valuable step toward mastering these essential concepts for responsible AI governance.</p>
+**Thank you for completing the quiz.**  
+Although your score did not meet the passing threshold this time, don’t be discouraged. Take a moment to review the chapter materials—paying special attention to historical IRB foundations, ethical oversight processes, and the role of AI-IRBs. Once you feel ready, come back and try again. Each attempt is a valuable step toward mastering these essential concepts for responsible AI governance.
 
 ## Questions and answer key
 
@@ -37,7 +39,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> The Nuremberg Trials (post–World War II) exposed severe ethical violations in medical research, leading to the creation of the Nuremberg Code. This code established principles such as informed consent and the protection of human research subjects, which later shaped the foundations of Institutional Review Boards (IRBs).</p>
+**Correct Answer: C**  
+**Explanation:** The Nuremberg Trials (post–World War II) exposed severe ethical violations in medical research, leading to the creation of the Nuremberg Code. This code established principles such as informed consent and the protection of human research subjects, which later shaped the foundations of Institutional Review Boards (IRBs).
 
 ### 2. Traditional IRBs were originally established primarily to:
 
@@ -50,7 +53,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> The historical role of IRBs was centered on protecting human participants in research (e.g., biomedical, social science), ensuring ethical standards like informed consent and minimizing harm.</p>
+**Correct Answer: B**  
+**Explanation:** The historical role of IRBs was centered on protecting human participants in research (e.g., biomedical, social science), ensuring ethical standards like informed consent and minimizing harm.
 
 ### 3. In the context of AI governance, one core function of AI-IRBs is to:
 
@@ -63,7 +67,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> AI-IRBs focus on ethical considerations unique to AI, including data privacy and the possibility of embedded bias in training data or algorithms. They help ensure AI systems align with societal values and legal requirements.</p>
+**Correct Answer: C**  
+**Explanation:** AI-IRBs focus on ethical considerations unique to AI, including data privacy and the possibility of embedded bias in training data or algorithms. They help ensure AI systems align with societal values and legal requirements.
 
 ### 4. Why is the concept of informed consent particularly challenging for AI projects?
 
@@ -76,7 +81,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> The “black box” nature of many AI algorithms makes it difficult to explain how decisions are derived. This lack of transparency complicates the process of fully informing participants or data subjects about potential risks and outcomes.</p>
+**Correct Answer: C**  
+**Explanation:** The “black box” nature of many AI algorithms makes it difficult to explain how decisions are derived. This lack of transparency complicates the process of fully informing participants or data subjects about potential risks and outcomes.
 
 ### 5. What is a key difference between internal and external AI-IRBs?
 
@@ -89,7 +95,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> Internal AI-IRBs exist within the organization and review projects with insider context, but may face conflicts of interest. External AI-IRBs, in contrast, bring independent expertise and a neutral perspective on ethical governance.</p>
+**Correct Answer: B**  
+**Explanation:** Internal AI-IRBs exist within the organization and review projects with insider context, but may face conflicts of interest. External AI-IRBs, in contrast, bring independent expertise and a neutral perspective on ethical governance.
 
 ### 6. One of the principal reasons AI-IRBs are needed, as discussed in the readings, is because AI systems:
 
@@ -102,7 +109,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> As AI becomes deeply integrated into healthcare, finance, and beyond, its decisions can affect individuals and communities on a large scale. AI-IRBs help ensure these decisions are fair, responsible, and ethically sound.</p>
+**Correct Answer: C**  
+**Explanation:** As AI becomes deeply integrated into healthcare, finance, and beyond, its decisions can affect individuals and communities on a large scale. AI-IRBs help ensure these decisions are fair, responsible, and ethically sound.
 
 ### 7. Which of the following best describes “algorithmic bias”?
 
@@ -115,7 +123,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> Algorithmic bias happens when AI is trained on datasets that contain historical or societal biases. This can lead to discriminatory or unfair outcomes unless specifically addressed.</p>
+**Correct Answer: B**  
+**Explanation:** Algorithmic bias happens when AI is trained on datasets that contain historical or societal biases. This can lead to discriminatory or unfair outcomes unless specifically addressed.
 
 ### 8. According to the material, which of the following is not typically a core function of AI-IRBs?
 
@@ -128,7 +137,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> While AI-IRBs have multiple functions—like reviewing ethics, monitoring compliance, and providing education—running public relations campaigns does not fall under their scope of ethical oversight.</p>
+**Correct Answer: C**  
+**Explanation:** While AI-IRBs have multiple functions—like reviewing ethics, monitoring compliance, and providing education—running public relations campaigns does not fall under their scope of ethical oversight.
 
 ### 9. Why is ongoing “compliance monitoring” essential for AI systems post-deployment?
 
@@ -141,7 +151,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> Once deployed, AI systems can evolve or adapt over time, potentially introducing new ethical concerns or biases. Ongoing monitoring ensures they remain compliant with established ethical and regulatory guidelines.</p>
+**Correct Answer: B**  
+**Explanation:** Once deployed, AI systems can evolve or adapt over time, potentially introducing new ethical concerns or biases. Ongoing monitoring ensures they remain compliant with established ethical and regulatory guidelines.
 
 ### 10. Which of the following strategies was highlighted as important for AI-IRBs to mitigate algorithmic bias?
 
@@ -154,4 +165,5 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> Selecting training data that accurately reflects the diversity of the real-world population helps AI systems avoid perpetuating societal biases. AI-IRBs can guide developers to include various demographic factors and monitor for fairness.</p>
+**Correct Answer: C**  
+**Explanation:** Selecting training data that accurately reflects the diversity of the real-world population helps AI systems avoid perpetuating societal biases. AI-IRBs can guide developers to include various demographic factors and monitor for fairness.

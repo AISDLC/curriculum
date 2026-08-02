@@ -18,11 +18,13 @@ source_updated_at: "2025-04-10T13:09:55.000Z"
 
 ### Pass message
 
-<p><strong>Well done!</strong><br>Your answers demonstrate a keen understanding of how the AI-IRB review process ensures ethical oversight. Keep applying these principles to maintain high standards when integrating AI into research designs.</p>
+**Well done!**  
+Your answers demonstrate a keen understanding of how the AI-IRB review process ensures ethical oversight. Keep applying these principles to maintain high standards when integrating AI into research designs.
 
 ### Fail message
 
-<p><strong>Thank you for completing the quiz.</strong><br>Your results suggest reviewing key IRB considerations—particularly around informed consent, beneficence, and the use of meta-governance AI. Refresh your knowledge of the lesson material and retake the quiz to deepen your grasp of ethically aligned AI research practices.</p>
+**Thank you for completing the quiz.**  
+Your results suggest reviewing key IRB considerations—particularly around informed consent, beneficence, and the use of meta-governance AI. Refresh your knowledge of the lesson material and retake the quiz to deepen your grasp of ethically aligned AI research practices.
 
 ## Questions and answer key
 
@@ -37,7 +39,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: A</strong><br><strong>Explanation:</strong> IRB submissions must include comprehensive project details (AI methods, risks, privacy measures) and consent documents so the board can evaluate ethical suitability.</p>
+**Correct Answer: A**  
+**Explanation:** IRB submissions must include comprehensive project details (AI methods, risks, privacy measures) and consent documents so the board can evaluate ethical suitability.
 
 ### 2. How does respect for persons primarily manifest within the AI-IRB framework?
 
@@ -50,7 +53,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: D</strong><br><strong>Explanation:</strong> Respect for persons entails honoring participants’ right to be fully informed, to give voluntary consent, and to withdraw without coercion or undue pressure.</p>
+**Correct Answer: D**  
+**Explanation:** Respect for persons entails honoring participants’ right to be fully informed, to give voluntary consent, and to withdraw without coercion or undue pressure.
 
 ### 3. A crucial reason the IRB scrutinizes data sets used in AI research is to:
 
@@ -63,7 +67,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> Biased or non-representative data can produce discriminatory outcomes. The IRB ensures that researchers address such risks before proceeding.</p>
+**Correct Answer: C**  
+**Explanation:** Biased or non-representative data can produce discriminatory outcomes. The IRB ensures that researchers address such risks before proceeding.
 
 ### 4. During AI-IRB reviews, which principle does beneficence primarily address?
 
@@ -76,7 +81,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> Beneficence requires weighing expected gains against possible harms, ensuring AI serves participant or societal good rather than risking undue harm.</p>
+**Correct Answer: B**  
+**Explanation:** Beneficence requires weighing expected gains against possible harms, ensuring AI serves participant or societal good rather than risking undue harm.
 
 ### 5. Justice in AI-IRB contexts generally requires:
 
@@ -89,7 +95,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> Justice means equitable treatment and consideration of diverse populations, preventing AI from disproportionately harming or excluding certain groups.</p>
+**Correct Answer: C**  
+**Explanation:** Justice means equitable treatment and consideration of diverse populations, preventing AI from disproportionately harming or excluding certain groups.
 
 ### 6. What is the primary function of meta-governance AI in the IRB review process?
 
@@ -102,7 +109,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: A</strong><br><strong>Explanation:</strong> Meta-governance AI aids by scanning proposals, identifying recurring ethical risks, and streamlining routine checks, thereby optimizing IRB workflow efficiency.</p>
+**Correct Answer: A**  
+**Explanation:** Meta-governance AI aids by scanning proposals, identifying recurring ethical risks, and streamlining routine checks, thereby optimizing IRB workflow efficiency.
 
 ### 7. When an AI-driven project receives IRB approval, why is ongoing monitoring still crucial?
 
@@ -115,7 +123,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: D</strong><br><strong>Explanation:</strong> Even after approval, changes can arise in study execution or AI performance. Continuous checks confirm the project remains ethically compliant over time.</p>
+**Correct Answer: D**  
+**Explanation:** Even after approval, changes can arise in study execution or AI performance. Continuous checks confirm the project remains ethically compliant over time.
 
 ### 8. Which situation might violate IRB standards in an AI research study?
 
@@ -128,7 +137,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> Failing to disclose the presence and function of AI in a study undermines informed consent, breaching ethical requirements for participant understanding.</p>
+**Correct Answer: B**  
+**Explanation:** Failing to disclose the presence and function of AI in a study undermines informed consent, breaching ethical requirements for participant understanding.
 
 ### 9. How can AI-IRB oversight be strengthened in large organizations with high proposal volume?
 
@@ -141,7 +151,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: A</strong><br><strong>Explanation:</strong> Automated tools can handle high-volume preliminary reviews, highlighting key concerns so IRB members can focus on in-depth ethical analysis.</p>
+**Correct Answer: A**  
+**Explanation:** Automated tools can handle high-volume preliminary reviews, highlighting key concerns so IRB members can focus on in-depth ethical analysis.
 
 ### 10. For the IRB to assess transparency in AI methods, researchers should:
 
@@ -154,4 +165,5 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> Providing accessible details on data flow and AI logic ensures clarity, fostering trust and informed decision-making by participants and the IRB alike.</p>
+**Correct Answer: C**  
+**Explanation:** Providing accessible details on data flow and AI logic ensures clarity, fostering trust and informed decision-making by participants and the IRB alike.
