@@ -21,7 +21,7 @@ const assignments = items.filter((item) => item.type === "assignment");
 const questions = quizzes.flatMap((item) => item.assessment?.questions || []);
 const options = questions.flatMap((question) => question.options || []);
 
-assert(course.modules.length === 6, `Expected 6 modules; found ${course.modules.length}`);
+assert(course.modules.length === 7, `Expected 7 modules; found ${course.modules.length}`); // PR-2.2 re-architecture
 assert(items.length === 60, `Expected 60 items; found ${items.length}`);
 assert(new Set(items.map((item) => item.id)).size === items.length, "Item IDs are not unique");
 assert(lessons.length === 30, `Expected 30 lessons; found ${lessons.length}`);

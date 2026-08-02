@@ -8,7 +8,7 @@ This directory is a source-faithful, open version of the course originally autho
 
 ## Inventory
 
-- 6 modules
+- 7 modules
 - 60 course items (30 lessons, 20 quizzes, and 10 assignments)
 - 200 quiz questions with 799 answer options
 - 20 original audio files
@@ -16,12 +16,15 @@ This directory is a source-faithful, open version of the course originally autho
 
 ## Course modules
 
-- [Introduction to AI Governance](modules/01-introduction-to-ai-governance/README.md)
-- [Foundations of Ethical AI Governance](modules/02-foundations-of-ethical-ai-governance/README.md)
-- [FINAL EXAM](modules/03-final-exam/README.md)
-- [The What, The Why, The How](modules/04-the-what-the-why-the-how/README.md)
-- [Advanced Insights and Next Steps](modules/05-advanced-insights-and-next-steps/README.md)
-- [Course Wrap-Up and Resources](modules/06-course-wrap-up-and-resources/README.md)
+- [Introduction](modules/01-introduction/README.md)
+- [Part I: Foundations](modules/02-part-i-foundations/README.md)
+- [Part II: Practice](modules/03-part-ii-practice/README.md)
+- [Part III: Operations](modules/04-part-iii-operations/README.md)
+- [Part IV: Leadership](modules/05-part-iv-leadership/README.md)
+- [Closing](modules/06-closing/README.md)
+- [FINAL EXAM](modules/07-final-exam/README.md)
+
+The original source module layout is preserved immutably at the `protocol-1` tag. This structure is the Protocol 2 re-architecture: chapter sequence unchanged, chapters grouped into four parts, orientation material consolidated into the Introduction, and the FINAL EXAM moved to the terminal position.
 
 ## Formats
 
