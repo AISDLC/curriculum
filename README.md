@@ -21,10 +21,24 @@ The AI-SDLC-Governance repository serves as the foundation of our AI governance 
 3. Join our Slack for discussions.
 4. Contribute via pull requests!
 
+## 🎓 Open Course
+
+The complete [AI-IRB Governance Certification™ course](courses/ai-irb-governance-certification/README.md) is available in this repository. The source-faithful package includes:
+
+- 6 modules and 60 ordered course items
+- 20 quizzes with all 200 questions, answer keys, and explanations
+- Original audio, PDF, DOCX, and image assets with SHA-256 checksums
+- Human-readable Markdown and a normalized machine-readable course model
+
+Validate the course export with:
+
+```bash
+node scripts/verify-course.mjs
+```
+
 ## 📌 Additional Resources
 - 📜 **Governance Whitepapers** – [View Documents](https://notion.ai-sdlc.institute/whitepapers)
 - 📅 **Training Courses** – [Enroll Here](https://ai-sdlc.institute/membership)
 
 ## 🛡️ License
 Licensed under **Creative Commons BY-SA 4.0**. See [LICENSE](LICENSE) for details.
-```
