@@ -18,11 +18,13 @@ source_updated_at: "2025-04-10T13:10:00.000Z"
 
 ### Pass message
 
-<p><strong>Congratulations on passing the quiz!</strong><br>You’ve demonstrated a strong understanding of how the SDLC is evolving to accommodate AI-specific challenges and the importance of incorporating AI-IRB principles into this new hybrid framework. Keep this momentum going as we explore the next chapters and deepen our knowledge of responsible, ethical AI development.</p>
+**Congratulations on passing the quiz!**  
+You’ve demonstrated a strong understanding of how the SDLC is evolving to accommodate AI-specific challenges and the importance of incorporating AI-IRB principles into this new hybrid framework. Keep this momentum going as we explore the next chapters and deepen our knowledge of responsible, ethical AI development.
 
 ### Fail message
 
-<p><strong>Thank you for completing the quiz.</strong><br>Your score indicates that some concepts need revisiting—especially around the iterative nature of AI projects and the integration of ethical governance. We recommend reviewing the chapter on how the AI-SDLC hybrid framework addresses the unique challenges of AI, then retaking the quiz to bolster your understanding. Each step strengthens your expertise in building responsible, future-facing AI solutions.</p>
+**Thank you for completing the quiz.**  
+Your score indicates that some concepts need revisiting—especially around the iterative nature of AI projects and the integration of ethical governance. We recommend reviewing the chapter on how the AI-SDLC hybrid framework addresses the unique challenges of AI, then retaking the quiz to bolster your understanding. Each step strengthens your expertise in building responsible, future-facing AI solutions.
 
 ## Questions and answer key
 
@@ -37,7 +39,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> The legacy SDLC traditionally follows a linear or “waterfall” sequence—requirement gathering, design, implementation, testing, deployment, and maintenance. It served as a foundational framework in the early days of software development.</p>
+**Correct Answer: B**  
+**Explanation:** The legacy SDLC traditionally follows a linear or “waterfall” sequence—requirement gathering, design, implementation, testing, deployment, and maintenance. It served as a foundational framework in the early days of software development.
 
 ### 2. One major limitation of the traditional SDLC in the context of AI projects is:
 
@@ -49,7 +52,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> AI development requires continuous testing, refinement, and learning from data—something the linear, rigid structure of traditional SDLC struggles to support.</p>
+**Correct Answer: C**  
+**Explanation:** AI development requires continuous testing, refinement, and learning from data—something the linear, rigid structure of traditional SDLC struggles to support.
 
 ### 3. The AI-SDLC hybrid framework is designed to:
 
@@ -62,7 +66,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> The AI-SDLC merges the structure of the legacy SDLC with agile, iterative processes and ethical governance principles (AI-IRB), ensuring continuous improvements and responsible AI oversight.</p>
+**Correct Answer: B**  
+**Explanation:** The AI-SDLC merges the structure of the legacy SDLC with agile, iterative processes and ethical governance principles (AI-IRB), ensuring continuous improvements and responsible AI oversight.
 
 ### 4. Why are AI Institutional Review Board (AI-IRB) principles crucial within the AI-SDLC hybrid framework?
 
@@ -75,7 +80,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> AI-IRB principles emphasize ethical governance (e.g., fairness, transparency, accountability) to ensure AI solutions are responsibly developed, mitigating concerns about bias and privacy violations.</p>
+**Correct Answer: C**  
+**Explanation:** AI-IRB principles emphasize ethical governance (e.g., fairness, transparency, accountability) to ensure AI solutions are responsibly developed, mitigating concerns about bias and privacy violations.
 
 ### 5. Compared to traditional software, AI systems require more:
 
@@ -88,7 +94,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> AI applications rely on data and ongoing model refinement; continuous feedback loops are essential to update AI models and maintain accuracy over time.</p>
+**Correct Answer: B**  
+**Explanation:** AI applications rely on data and ongoing model refinement; continuous feedback loops are essential to update AI models and maintain accuracy over time.
 
 ### 6. One benefit of integrating AI into the requirement-gathering phase is:
 
@@ -101,7 +108,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> By leveraging techniques like natural language processing (NLP) and sentiment analysis, AI can extract useful insights from user inputs and historical data, enhancing the clarity and scope of requirements.</p>
+**Correct Answer: B**  
+**Explanation:** By leveraging techniques like natural language processing (NLP) and sentiment analysis, AI can extract useful insights from user inputs and historical data, enhancing the clarity and scope of requirements.
 
 ### 7. In the design phase, AI tools can:
 
@@ -114,7 +122,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> AI-driven generative design tools can rapidly create various design options based on criteria and constraints, allowing teams to choose the optimal approach before implementation.</p>
+**Correct Answer: B**  
+**Explanation:** AI-driven generative design tools can rapidly create various design options based on criteria and constraints, allowing teams to choose the optimal approach before implementation.
 
 ### 8. One key advantage of AI-driven testing is:
 
@@ -127,7 +136,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> AI can generate and execute test cases more efficiently than manual methods, improving coverage. Machine learning algorithms also adapt tests by analyzing software behavior, resulting in more robust testing.</p>
+**Correct Answer: C**  
+**Explanation:** AI can generate and execute test cases more efficiently than manual methods, improving coverage. Machine learning algorithms also adapt tests by analyzing software behavior, resulting in more robust testing.
 
 ### 9. Why is documentation particularly vital in AI projects?
 
@@ -140,7 +150,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> Comprehensive documentation of design decisions, dataset sources, and model assumptions ensures transparency, makes audits feasible, and supports ongoing governance and accountability in AI projects.</p>
+**Correct Answer: B**  
+**Explanation:** Comprehensive documentation of design decisions, dataset sources, and model assumptions ensures transparency, makes audits feasible, and supports ongoing governance and accountability in AI projects.
 
 ### 10. Which statement best characterizes the AI-SDLC hybrid framework’s overarching goal?
 
@@ -153,4 +164,5 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> The AI-SDLC hybrid framework weaves together iterative development cycles with AI-IRB ethical principles, ensuring continuous improvement, accountability, and broader stakeholder engagement.</p>
+**Correct Answer: C**  
+**Explanation:** The AI-SDLC hybrid framework weaves together iterative development cycles with AI-IRB ethical principles, ensuring continuous improvement, accountability, and broader stakeholder engagement.

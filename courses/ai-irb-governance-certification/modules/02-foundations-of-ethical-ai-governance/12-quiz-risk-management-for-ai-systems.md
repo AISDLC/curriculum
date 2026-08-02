@@ -18,11 +18,13 @@ source_updated_at: "2025-04-10T13:09:55.000Z"
 
 ### Pass message
 
-<p><strong>Excellent Work!</strong><br>Your answers demonstrate a clear command of risk identification, categorization, and mitigation strategies for AI systems. You’re well-prepared to implement robust controls and governance protocols that foster trustworthy innovation in AI.</p>
+**Excellent Work!**  
+Your answers demonstrate a clear command of risk identification, categorization, and mitigation strategies for AI systems. You’re well-prepared to implement robust controls and governance protocols that foster trustworthy innovation in AI.
 
 ### Fail message
 
-<p><strong>Thank You for Completing the Quiz.</strong><br>Your results suggest revisiting the core concepts around AI risk domains, proactive assessments, and resilience-building practices. Review the lesson’s key frameworks—like D.A.R.E. and FMEA—and apply them to concrete examples before retaking the quiz to deepen your understanding of responsible AI risk management.</p>
+**Thank You for Completing the Quiz.**  
+Your results suggest revisiting the core concepts around AI risk domains, proactive assessments, and resilience-building practices. Review the lesson’s key frameworks—like D.A.R.E. and FMEA—and apply them to concrete examples before retaking the quiz to deepen your understanding of responsible AI risk management.
 
 ## Questions and answer key
 
@@ -37,7 +39,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: D</strong><br><strong>Explanation:</strong> AI involves vulnerabilities beyond simple business metrics—teams must address operational failures, ethical harms, cyber threats, and regulatory obligations throughout the AI lifecycle.</p>
+**Correct Answer: D**  
+**Explanation:** AI involves vulnerabilities beyond simple business metrics—teams must address operational failures, ethical harms, cyber threats, and regulatory obligations throughout the AI lifecycle.
 
 ### 2. During the design phase of an AI system, which approach best promotes proactive risk identification?
 
@@ -50,7 +53,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: A</strong><br><strong>Explanation:</strong> FMEA and HACCP help teams methodically uncover weaknesses, enabling early fixes before large-scale deployment. Collaborative input strengthens the overall risk review process.</p>
+**Correct Answer: A**  
+**Explanation:** FMEA and HACCP help teams methodically uncover weaknesses, enabling early fixes before large-scale deployment. Collaborative input strengthens the overall risk review process.
 
 ### 3. What does “resilience” mean when discussing AI risk management?
 
@@ -63,7 +67,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> Resilience means anticipating and handling disruptions or failures. Redundant systems, active monitoring, and quick response strategies keep AI functional under stress.</p>
+**Correct Answer: C**  
+**Explanation:** Resilience means anticipating and handling disruptions or failures. Redundant systems, active monitoring, and quick response strategies keep AI functional under stress.
 
 ### 4. In the D.A.R.E. model (Data, Algorithm, Regulation, Ethics), which dimension focuses on abiding by existing laws and policies?
 
@@ -76,7 +81,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> The “Regulation” category of D.A.R.E. covers adherence to local and international legal standards, demanding alignment with evolving policies to avoid fines and reputational damage.</p>
+**Correct Answer: B**  
+**Explanation:** The “Regulation” category of D.A.R.E. covers adherence to local and international legal standards, demanding alignment with evolving policies to avoid fines and reputational damage.
 
 ### 5. How might an organization best address adversarial threats targeting its AI models?
 
@@ -89,7 +95,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: D</strong><br><strong>Explanation:</strong> Adversarial attacks often involve subtle data manipulations. Proactive monitoring coupled with secure design resists such exploits and preserves correct AI functioning.</p>
+**Correct Answer: D**  
+**Explanation:** Adversarial attacks often involve subtle data manipulations. Proactive monitoring coupled with secure design resists such exploits and preserves correct AI functioning.
 
 ### 6. Which of the following best illustrates proactive compliance risk management in AI?
 
@@ -102,7 +109,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: A</strong><br><strong>Explanation:</strong> Compliance demands ongoing monitoring of laws, routine internal reviews, and timely system modifications to ensure alignment with current legal frameworks.</p>
+**Correct Answer: A**  
+**Explanation:** Compliance demands ongoing monitoring of laws, routine internal reviews, and timely system modifications to ensure alignment with current legal frameworks.
 
 ### 7. Which ethical risk can arise if an AI model is trained on skewed historical data?
 
@@ -115,7 +123,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> Biased datasets can perpetuate unfair treatment—reinforcing inequalities or stereotypes. Proper vetting and diverse training data are crucial to mitigate harm.</p>
+**Correct Answer: C**  
+**Explanation:** Biased datasets can perpetuate unfair treatment—reinforcing inequalities or stereotypes. Proper vetting and diverse training data are crucial to mitigate harm.
 
 ### 8. To enhance resilience in a critical AI application, which practice is most beneficial?
 
@@ -128,7 +137,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: B</strong><br><strong>Explanation:</strong> Fail-safes, robust monitoring, and inclusive feedback maintain consistent operations despite system disruptions, supporting the principle of ongoing resilience.</p>
+**Correct Answer: B**  
+**Explanation:** Fail-safes, robust monitoring, and inclusive feedback maintain consistent operations despite system disruptions, supporting the principle of ongoing resilience.
 
 ### 9. Which step should an AI governance committee include in its standard protocols for effective risk management?
 
@@ -141,7 +151,8 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: C</strong><br><strong>Explanation:</strong> Effective governance involves clearly defining responsibilities, ongoing compliance checks, and multidisciplinary engagement (including ethics experts) to address AI’s complex implications.</p>
+**Correct Answer: C**  
+**Explanation:** Effective governance involves clearly defining responsibilities, ongoing compliance checks, and multidisciplinary engagement (including ethics experts) to address AI’s complex implications.
 
 ### 10. In the context of risk categorization for AI, why is a structured framework crucial?
 
@@ -154,4 +165,5 @@ Type: single
 
 **Explanation**
 
-<p><strong>Correct Answer: D</strong><br><strong>Explanation:</strong> A formal framework organizes risk domains to guide appropriate response efforts. By clarifying and ranking threats, teams can handle them more effectively and stay aligned with best practices.</p>
+**Correct Answer: D**  
+**Explanation:** A formal framework organizes risk domains to guide appropriate response efforts. By clarifying and ranking threats, teams can handle them more effectively and stay aligned with best practices.
