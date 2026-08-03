@@ -1,0 +1,27 @@
+---
+// /briefs/<slug>/ — a dated record rendered verbatim (work order §4).
+// The original markdown is also published byte-identical at
+// /briefs/<slug>.md (copied by scripts/copy-course-assets.mjs) and the
+// site link checker diffs it against briefs/<slug>.md in the repository.
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  const briefs = await getCollection('briefs');
+  return briefs.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const title = entry.body?.match(/^# (.+)$/m)?.[1] ?? entry.id;
+const date = entry.id.slice(0, 10);
+---
+
+<Base title={title} description={`Dated record, ${date}. Never rewritten; corrections accrue as later dated briefs.`}>
+  <nav class="item-meta">
+    <a href="/briefs/">Briefs</a> &rsaquo; dated record, committed {date} &middot;
+    never rewritten &middot;
+    <a href={`/briefs/${entry.id}.md`}>original markdown (byte-identical)</a>
+  </nav>
+  <Content />
+</Base>

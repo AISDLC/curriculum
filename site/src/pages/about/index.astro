@@ -1,0 +1,50 @@
+---
+// /about/ — short institute page from README.md facts only, plus the
+// repository's own LICENSE and TRADEMARKS.md. No new claims (work
+// order §4, §7).
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../lib/course';
+---
+
+<Base title="About" description="About the AI-SDLC Institute's open curriculum repository.">
+  <h1>About</h1>
+
+  <p>
+    The AI-SDLC Institute publishes its open curriculum and governance
+    records in a public repository:
+    <a href={SITE.repo}>github.com/AISDLC/curriculum</a>. This site is a
+    static rendering of that repository — the repository is the record.
+  </p>
+
+  <h2>The open course</h2>
+  <p>
+    The complete <a href="/course/">{SITE.courseName} course</a> is available
+    in the repository as a source-faithful package: human-readable Markdown
+    and a normalized machine-readable course model, 20 quizzes with all 200
+    questions, answer keys, and explanations, and the original audio, PDF,
+    DOCX, and image assets with SHA-256 checksums. Validate the course export
+    with <code>node scripts/verify-course.mjs</code>.
+  </p>
+
+  <h2>License and trademarks</h2>
+  <p>
+    Course materials are licensed under
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons
+    BY-SA 4.0</a> (<a href={`${SITE.repo}/blob/main/LICENSE`}>LICENSE</a>):
+    free to copy, adapt, teach, and redistribute with attribution. The license
+    covers copyright in the materials; it does not grant trademark rights.
+    CGAI&trade;, AI-IRB Governance Certification&trade;, and AI-SDLC
+    Institute&trade; are trademarks of the Institute, and CGAI&trade;
+    credentials are issued exclusively by the Institute (see
+    <a href={`${SITE.repo}/blob/main/TRADEMARKS.md`}>TRADEMARKS.md</a>).
+  </p>
+
+  <h2>Records</h2>
+  <p>
+    <a href="/briefs/">Briefs</a> are dated records, committed the day they
+    are written and never rewritten; corrections accrue as later dated briefs.
+    The <a href="/claims/">claims ledger</a> tracks public claims to
+    resolution, append-only. The <a href="/assessment/">assessment
+    specification</a> is proposed-normative pending council ratification.
+  </p>
+</Base>

@@ -1,0 +1,66 @@
+---
+// /course/ — module index from the directory structure (work order §4).
+// Module titles come from course.json structure; item titles from each
+// item's own body H1. Only visibility:"published" items are listed.
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { SITE, listModules, stripOrdinal } from '../../lib/course';
+
+const modules = listModules();
+const entries = (await getCollection('courseItems'))
+  .filter((e) => e.data.visibility === 'published')
+  .sort((a, b) => a.data.module_order - b.data.module_order || a.data.order - b.data.order);
+
+const titleOf = (body: string | undefined) =>
+  body?.match(/^# (.+)$/m)?.[1] ?? '(untitled)';
+
+const TYPE_LABEL = { lesson: 'Lesson', quiz: 'Quiz', assignment: 'Assignment' } as const;
+
+const byModule = modules.map((m) => ({
+  ...m,
+  items: entries
+    .filter((e) => e.data.module_order === m.order)
+    .map((e) => {
+      const [dir, file] = e.id.split('/');
+      return {
+        href: `/course/${stripOrdinal(dir)}/${stripOrdinal(file)}/`,
+        title: titleOf(e.body),
+        type: TYPE_LABEL[e.data.type],
+      };
+    }),
+}));
+
+const itemCount = entries.length;
+---
+
+<Base
+  title={SITE.courseName}
+  description="Module index of the AI-IRB Governance Certification course, rendered from the repository."
+  courseFooter={true}
+>
+  <h1>{SITE.courseName}</h1>
+  <p class="lede">{SITE.tagline}</p>
+  <p>
+    {modules.length} modules &middot; {itemCount} items, rendered from the
+    <a href={`${SITE.repo}/tree/main/courses/ai-irb-governance-certification`}>repository</a>.
+    Audio lessons are served as plain MP3 files; chapter materials as PDF/DOCX.
+  </p>
+
+  {
+    byModule.map((m) => (
+      <section>
+        <h2>
+          {m.order}. {m.title}
+        </h2>
+        <ul>
+          {m.items.map((it) => (
+            <li>
+              <a href={it.href}>{it.title}</a>
+              {it.type !== 'Lesson' && <small> — {it.type}</small>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</Base>

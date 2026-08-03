@@ -1,0 +1,83 @@
+---
+// /course/<module>/<item>/ — one page per published item markdown
+// (work order §4). The body renders verbatim through the markdown
+// pipeline; asset and cross-document links are mapped by the remark
+// rewriter. Bodies are never edited.
+import { getCollection, render } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import { SITE, listModules, stripOrdinal } from '../../../lib/course';
+
+export async function getStaticPaths() {
+  const modules = listModules();
+  const titleByOrder = new Map(modules.map((m) => [m.order, m.title]));
+  const entries = (await getCollection('courseItems'))
+    .filter((e) => e.data.visibility === 'published')
+    .sort(
+      (a, b) =>
+        a.data.module_order - b.data.module_order || a.data.order - b.data.order,
+    );
+
+  return entries.map((entry, i) => {
+    const [dir, file] = entry.id.split('/');
+    const sib = (n: typeof entry | undefined) => {
+      if (!n) return null;
+      const [ndir, nfile] = n.id.split('/');
+      return {
+        href: `/course/${stripOrdinal(ndir)}/${stripOrdinal(nfile)}/`,
+        title: n.body?.match(/^# (.+)$/m)?.[1] ?? '(untitled)',
+      };
+    };
+    return {
+      params: { module: stripOrdinal(dir), item: stripOrdinal(file) },
+      props: {
+        entry,
+        moduleTitle: titleByOrder.get(entry.data.module_order) ?? '',
+        prev: sib(entries[i - 1]),
+        next: sib(entries[i + 1]),
+      },
+    };
+  });
+}
+
+const { entry, moduleTitle, prev, next } = Astro.props;
+const { Content } = await render(entry);
+
+const title = entry.body?.match(/^# (.+)$/m)?.[1] ?? '(untitled)';
+const TYPE_LABEL = { lesson: 'Lesson', quiz: 'Quiz', assignment: 'Assignment' } as const;
+const typeLabel = TYPE_LABEL[entry.data.type];
+const sourcePath = `courses/ai-irb-governance-certification/modules/${entry.id}.md`;
+const updated = entry.data.source_updated_at?.slice(0, 10);
+---
+
+<Base title={title} description={`${typeLabel} — ${moduleTitle}`} courseFooter={true}>
+  <nav class="item-meta">
+    <a href="/course/">Course</a> &rsaquo; {moduleTitle} &rsaquo; {typeLabel}
+    {updated && <> &middot; source updated {updated}</>}
+    &middot; <a href={`${SITE.repo}/blob/main/${sourcePath}`}>source</a>
+  </nav>
+
+  {
+    entry.data.type === 'quiz' && (
+      <aside class="status-banner">
+        The machine-readable question bank and answer key for this course live
+        in the repository:{' '}
+        <a
+          href={`${SITE.repo}/blob/main/courses/ai-irb-governance-certification/course.json`}
+        >
+          course.json
+        </a>{' '}
+        (<code>assessment.questions</code>). This page renders the quiz item's
+        published body.
+      </aside>
+    )
+  }
+
+  <Content />
+
+  <hr />
+  <nav>
+    {prev && <p>Previous: <a href={prev.href}>{prev.title}</a></p>}
+    {next && <p>Next: <a href={next.href}>{next.title}</a></p>}
+    <p><a href="/course/">All modules</a></p>
+  </nav>
+</Base>

@@ -1,0 +1,33 @@
+---
+// /briefs/ — index of dated records (work order §4). Intro text is the
+// repository's own briefs/README.md, rendered verbatim.
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+const briefs = (await getCollection('briefs')).sort((a, b) =>
+  b.id.localeCompare(a.id),
+);
+const readme = (await getCollection('records')).find((e) =>
+  /briefs\/readme/i.test(e.id),
+);
+const Intro = readme ? (await render(readme)).Content : null;
+
+const rows = briefs.map((b) => ({
+  href: `/briefs/${b.id}/`,
+  date: b.id.slice(0, 10),
+  title: b.body?.match(/^# (.+)$/m)?.[1] ?? b.id,
+}));
+---
+
+<Base title="Briefs" description="Dated records of the AI-SDLC Institute — never rewritten; corrections accrue as later dated briefs.">
+  {Intro ? <Intro /> : <h1>Institute Briefs</h1>}
+  <ul>
+    {
+      rows.map((r) => (
+        <li>
+          <strong>{r.date}</strong> — <a href={r.href}>{r.title}</a>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

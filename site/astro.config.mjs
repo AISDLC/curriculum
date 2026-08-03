@@ -4,10 +4,14 @@
 // *.github.io/curriculum preview URL — expected and transient (§3); verify
 // locally with `npm run preview`.
 import { defineConfig } from 'astro/config';
+import remarkRewriteLinks from './src/lib/remark-rewrite-links.mjs';
 
 export default defineConfig({
   site: 'https://ai-sdlc.institute',
   base: '/',
   output: 'static',
   trailingSlash: 'always',
+  markdown: {
+    remarkPlugins: [remarkRewriteLinks],
+  },
 });

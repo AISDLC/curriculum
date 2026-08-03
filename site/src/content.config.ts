@@ -28,4 +28,14 @@ const briefs = defineCollection({
   schema: z.object({}).passthrough(),
 });
 
-export const collections = { courseItems, briefs };
+// Repo-root records rendered on fixed routes: the claims ledger, the
+// assessment spec, and the briefs index intro (work order §4).
+const records = defineCollection({
+  loader: glob({
+    pattern: ['CLAIMS.md', 'assessment/SPEC.md', 'briefs/README.md'],
+    base: '..',
+  }),
+  schema: z.object({}).passthrough(),
+});
+
+export const collections = { courseItems, briefs, records };
