@@ -97,15 +97,15 @@ Selected candidates will be invited to an executive briefing call to discuss AI-
 * * *
 
 **Need assistance?**  
-Contact us at [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#094879796570494840245a4d454a2740677a7d607d7c7d6c)  
+Contact us at [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#632213130f1a23222a4e30272f204d2a0d10170a17161706)  
 
 **_🚀 AI-SDLC Institute – Where Responsible AI Begins._**
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#2a63444c456a6b6307796e6669046344595e435e5f5e4f)
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#61280f070e2120284c32252d224f280f12150815141504)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 

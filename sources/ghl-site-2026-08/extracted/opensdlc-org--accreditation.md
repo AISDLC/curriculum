@@ -114,9 +114,9 @@ For Corporations, AI Labs & Policy Institutions:**
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#20694e464f6061690d73646c630e694e53544954555445)
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#efa6818980afaea6c2bcaba3acc1a6819c9b869b9a9b8a)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 

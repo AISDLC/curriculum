@@ -199,9 +199,9 @@ Members get access to our repository of tools geared for fast-paced development 
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#1c55727a735c5d55314f58505f3255726f687568696879)
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#357c5b535a75747c18667179761b7c5b46415c41404150)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 

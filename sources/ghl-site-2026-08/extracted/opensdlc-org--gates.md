@@ -1048,9 +1048,9 @@ Copyright © 2025 - All rights reserved to AI–IRB Governed AI-SDLC.Institute
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#8fc6e1e9e0cfcec6a2dccbc3cca1c6e1fcfbe6fbfafbea)
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#0b42656d644b4a4226584f4748254265787f627f7e7f6e)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 

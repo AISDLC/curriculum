@@ -217,9 +217,9 @@ _In an era of rapid AI advancement,_ **_up to 80% of AI projects never reach suc
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://ai-sdlc.institute/cdn-cgi/l/email-protection#1e577078715e5f57334d5a525d3057706d6a776a6b6a7b)
+**Email:** [\[email protected\]](https://ai-sdlc.institute/cdn-cgi/l/email-protection#f9b0979f96b9b8b0d4aabdb5bad7b0978a8d908d8c8d9c)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 

@@ -199,9 +199,9 @@ We provide training sessions not just for technical teams, but also for marketin
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#347d5a525b74757d19677078771a7d5a47405d40414051)
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#96dff8f0f9d6d7dfbbc5d2dad5b8dff8e5e2ffe2e3e2f3)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 

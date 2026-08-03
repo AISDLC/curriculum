@@ -108,9 +108,9 @@ Some certifications are available separately, but **full membership unlocks AI-S
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#2e674048416e6f67037d6a626d0067405d5a475a5b5a4b)
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#cb82a5ada48b8a82e6988f8788e582a5b8bfa2bfbebfae)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 

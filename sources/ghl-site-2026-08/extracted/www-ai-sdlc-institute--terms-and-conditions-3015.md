@@ -148,7 +148,7 @@ We may assign our rights or obligations hereunder at any time, without prior not
 
 Contact
 
-For any questions or concerns regarding these Terms, please contact us at [\[email protected\]](https://www.ai-sdlc.institute/cdn-cgi/l/email-protection#bbc8cecbcbd4c9cffbdad296c8dfd7d895d2d5c8cfd2cfcecfde).
+For any questions or concerns regarding these Terms, please contact us at [\[email protected\]](https://www.ai-sdlc.institute/cdn-cgi/l/email-protection#4e3d3b3e3e213c3a0e2f27633d2a222d6027203d3a273a3b3a2b).
 
 ### **12\. ACCEPTANCE & ACKNOWLEDGMENT**
 
@@ -156,4 +156,4 @@ By checking any acceptance box, clicking “I Agree,” or using any part of our
 
 * * *
 
-Copyright © 2025 [AI-SDLC.Institute](http://ai-sdlc.institute/) – All Rights Reserved. We look forward to providing a supportive environment for AI SDLC excellence while preserving our collective sovereignty as a private membership association. If you have any further questions or concerns, please let us know at [\[email protected\]](https://www.ai-sdlc.institute/cdn-cgi/l/email-protection#98ebede8e8f7eaecd8f9f1b5ebfcf4fbb6f1f6ebecf1ecedecfd).
+Copyright © 2025 [AI-SDLC.Institute](http://ai-sdlc.institute/) – All Rights Reserved. We look forward to providing a supportive environment for AI SDLC excellence while preserving our collective sovereignty as a private membership association. If you have any further questions or concerns, please let us know at [\[email protected\]](https://www.ai-sdlc.institute/cdn-cgi/l/email-protection#53202623233c212713323a7e20373f307d3a3d20273a27262736).

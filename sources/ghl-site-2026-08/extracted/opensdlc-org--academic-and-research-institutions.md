@@ -194,9 +194,9 @@ Partner with AI-SDLC Institute to weave governance into the fabric of your scien
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#0d44636b624d4c44205e49414e2344637e796479787968)
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#7a33141c153a3b3357293e3639543314090e130e0f0e1f)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 

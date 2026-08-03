@@ -27,16 +27,22 @@ Hosts captured: `ai-sdlc.institute`, `www.ai-sdlc.institute`,
 (Cloudflare artifacts, not pages), asset files, third-party domains
 (CDNs, social profiles).
 
+Deduplication: query strings and fragments stripped, paths case-folded
+(GoHighLevel paths are case-insensitive), and http folded to https (the
+server 301s http to https). One manifest row per unique resource; every
+row's SHA-256 values validated against the stored files at capture time.
+
 ## Layout
 
-- `MANIFEST.md` — one row per fetch: requested URL, final URL after
+- `MANIFEST.md` — one row per unique page: requested URL, final URL after
   redirects, UTC timestamp, HTTP status, raw file, SHA-256, byte size,
   extraction file, extraction SHA-256.
 - `pages/*.html` — raw HTML, byte-exact as served in a single crawl
   session on 2026-08-03.
 - `extracted/*.md` — clean markdown derived from the raw HTML (scripts,
-  styles, head, and frames removed; URLs absolutized). Derived files, not
-  substitutes for the raw record.
+  styles, head, and frames removed; URLs absolutized; `tel:` links
+  unwrapped to plain text). Derived files, not substitutes for the raw
+  record.
 
 ## Structural findings recorded at capture time
 

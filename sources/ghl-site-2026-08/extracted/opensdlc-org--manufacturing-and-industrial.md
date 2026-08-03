@@ -197,9 +197,9 @@ Members have access to specialized templates and checklists. For example: a **â€
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#e7ae898188a7a6aecab4a3aba4c9ae8994938e93929382)
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#4c05222a230c0d05611f08000f6205223f382538393829)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 

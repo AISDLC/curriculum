@@ -183,21 +183,9 @@ Members receive access to AI-SDLC Institute’s secure library of governance res
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#0d44636b624d4c44205e49414e2344637e796479787968)
-
-**Github.com/**[AISDLC](https://github.com/aisdlc)
-
-![](https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/mFRWozaZIly4J7v0E4Sq/media/67a7c704fc7685355211f1d8.png)
-
-Copyright ©2025 . [AI-SDLC.Institute](http://ai-sdlc.institute/) - All Rights Reserved Worldwide
-
-[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
-
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
-
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#034a6d656c43424a2e50474f402d4a6d70776a77767766)
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#5d14333b321d1c14700e19111e7314332e293429282938)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 
@@ -207,9 +195,21 @@ Copyright ©2025 . [AI-SDLC.Institute](http://ai-sdlc.institute/) - All Rights R
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#4f062129200f0e06621c0b030c6106213c3b263b3a3b2a)
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#3f765159507f7e76126c7b737c1176514c4b564b4a4b5a)
+
+**Github.com/**[AISDLC](https://github.com/aisdlc)
+
+![](https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/mFRWozaZIly4J7v0E4Sq/media/67a7c704fc7685355211f1d8.png)
+
+Copyright ©2025 . [AI-SDLC.Institute](http://ai-sdlc.institute/) - All Rights Reserved Worldwide
+
+[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
+
+**Call:** +1 (844) 423-6674
+
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#4b02252d240b0a0266180f0708650225383f223f3e3f2e)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 

@@ -183,9 +183,9 @@ Agencies can access AI-SDLC Institute’s repository of templates, checklists, a
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#2a63444c456a6b6307796e6669046344595e435e5f5e4f)
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#21684f474e6160680c72656d620f684f52554855545544)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 

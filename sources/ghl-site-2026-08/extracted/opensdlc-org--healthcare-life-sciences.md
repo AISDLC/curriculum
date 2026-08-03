@@ -191,9 +191,9 @@ Members gain access to AI-SDLC Institute’s library of Standard Operating Proce
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#eaa3848c85aaaba3c7b9aea6a9c4a384999e839e9f9e8f)
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#b7fed9d1d8f7f6fe9ae4f3fbf499fed9c4c3dec3c2c3d2)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 

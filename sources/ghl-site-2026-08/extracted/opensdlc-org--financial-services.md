@@ -191,9 +191,9 @@ Members receive access to AI-SDLC’s enterprise-ready frameworks and templates 
 
 [![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/facebook-brand.svg)](https://facebook.com/opensdlc)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/x-brand.svg)](https://x.com/CTO)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/linkedin-brand.svg)](https://www.linkedin.com/company/ai-sdlc-institute)[![social media icon](https://stcdn.leadconnectorhq.com/funnel/icons/brand/instagram-brand.svg)](https://www.instagram.com/aisdlc.institute/)
 
-**Call:** [+1 (844) 423-6674](tel:+18444236674)
+**Call:** +1 (844) 423-6674
 
-**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#60290e060f2021294d33242c234e290e13140914151405)
+**Email:** [\[email protected\]](https://opensdlc.org/cdn-cgi/l/email-protection#e8a1868e87a8a9a1c5bbaca4abc6a1869b9c819c9d9c8d)
 
 **Github.com/**[AISDLC](https://github.com/aisdlc)
 
