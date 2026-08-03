@@ -1,0 +1,62 @@
+---
+// Base layout. Zero client JavaScript; no external requests of any kind
+// (work order §3): system fonts, same-origin CSS only.
+import '../styles/global.css';
+import { SITE } from '../lib/course';
+
+interface Props {
+  title: string;
+  description?: string;
+  /** Course pages carry the CC BY-SA 4.0 footer notice (work order §3). */
+  courseFooter?: boolean;
+}
+
+const { title, description, courseFooter = false } = Astro.props;
+const pageTitle = title === SITE.name ? title : `${title} — ${SITE.name}`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    {description && <meta name="description" content={description} />}
+    <meta name="generator" content={Astro.generator} />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">{SITE.name}</a>
+      <nav>
+        <a href="/course/">Course</a>
+        <a href="/briefs/">Briefs</a>
+        <a href="/claims/">Claims</a>
+        <a href="/assessment/">Assessment</a>
+        <a href="/about/">About</a>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      {
+        courseFooter && (
+          <p>
+            Course content is licensed under{' '}
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+            {' '}(<a href={`${SITE.repo}/blob/main/LICENSE`}>LICENSE</a>). Attribution:
+            AI-SDLC Institute.
+          </p>
+        )
+      }
+      <p>
+        The <a href={SITE.repo}>repository</a> is the record; this site renders it.
+      </p>
+      <p>
+        AI-IRB Governance Certification&trade;, CGAI&trade;, and AI-SDLC
+        Institute&trade; are trademarks of the AI-SDLC Institute (see{' '}
+        <a href={`${SITE.repo}/blob/main/TRADEMARKS.md`}>TRADEMARKS.md</a>).
+      </p>
+    </footer>
+  </body>
+</html>
