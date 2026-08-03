@@ -1,0 +1,17 @@
+{
+  "name": "aisdlc-institute-site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Static rendering of the AI-SDLC Institute curriculum repository (Protocol 3). The repository is the record; this site renders it.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/copy-course-assets.mjs",
+    "check": "node scripts/check-site-links.mjs",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^5.0.0"
+  }
+}

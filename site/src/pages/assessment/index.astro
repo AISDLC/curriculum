@@ -1,0 +1,25 @@
+---
+// /assessment/ — assessment/SPEC.md rendered with its status visible
+// (work order §4). The banner quotes the specification's own status
+// paragraph; no new claims.
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+const spec = (await getCollection('records')).find((e) =>
+  /assessment\/spec/i.test(e.id),
+);
+if (!spec) throw new Error('assessment/SPEC.md not found in records collection');
+const { Content } = await render(spec);
+
+// The spec's own words: "**Status:** proposed-normative. …"
+const statusSentence =
+  spec.body?.match(/\*\*Status:\*\*\s*([\s\S]*?)(?:\n\n)/)?.[1]?.replace(/\s+/g, ' ').trim() ??
+  'proposed-normative.';
+---
+
+<Base title="CGAI™ Assessment Specification" description="The specification governing the CGAI credential. Proposed-normative pending council ratification.">
+  <aside class="status-banner">
+    <strong>Status (from the specification):</strong> {statusSentence}
+  </aside>
+  <Content />
+</Base>

@@ -1,0 +1,40 @@
+---
+// Home (work order §4): positioning, course entry, credential funnel line.
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/course';
+---
+
+<Base
+  title={SITE.name}
+  description="Open curriculum and governance records of the AI-SDLC Institute."
+>
+  <h1>AI-SDLC Institute</h1>
+  <p class="lede">{SITE.tagline}</p>
+
+  <p>
+    The complete <strong>{SITE.courseName}</strong> course is open under
+    CC&nbsp;BY-SA&nbsp;4.0 and published here in full — module markdown, dated
+    briefs, the claims ledger, and the assessment specification, rendered
+    directly from the
+    <a href={SITE.repo}>public repository</a>.
+  </p>
+
+  <p>
+    <a href="/course/"><strong>Start the course &rarr;</strong></a>
+  </p>
+
+  <h2>The credential</h2>
+  <p>
+    Studying is free; certification is governed. The {SITE.credential} credential
+    is defined by the <a href="/assessment/">assessment specification</a> —
+    proposed-normative pending council ratification — and is issued exclusively
+    by the AI-SDLC Institute.
+  </p>
+
+  <h2>Records</h2>
+  <ul>
+    <li><a href="/briefs/">Briefs</a> — dated records, immutable once published.</li>
+    <li><a href="/claims/">Claims ledger</a> — public claims tracked to resolution.</li>
+    <li><a href="/about/">About the Institute</a></li>
+  </ul>
+</Base>

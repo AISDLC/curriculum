@@ -1,0 +1,14 @@
+---
+// /claims/ — CLAIMS.md rendered read-only (work order §4). The ledger's
+// own header text states its append-only convention; nothing is added.
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+const claims = (await getCollection('records')).find((e) => /^claims$/i.test(e.id));
+if (!claims) throw new Error('CLAIMS.md not found in records collection');
+const { Content } = await render(claims);
+---
+
+<Base title="Claims Ledger" description="Public claims made by or about the AI-SDLC Institute, tracked to resolution. Append-only.">
+  <Content />
+</Base>
