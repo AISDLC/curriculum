@@ -1,7 +1,9 @@
 ---
-// Home (work order §4): positioning, course entry, credential funnel line.
+// Home — positioning from the merged GHL capture after A1.4 triage
+// (see docs/protocol-3/COPY-TRIAGE.md). Tagline and credential line are
+// ratified Protocol 3 voice; mission prose is Bucket A from the capture.
 import Base from '../layouts/Base.astro';
-import { SITE } from '../lib/course';
+import { SITE, courseHome } from '../lib/course';
 ---
 
 <Base
@@ -12,15 +14,37 @@ import { SITE } from '../lib/course';
   <p class="lede">{SITE.tagline}</p>
 
   <p>
-    The complete <strong>{SITE.courseName}</strong> course is open under
-    CC&nbsp;BY-SA&nbsp;4.0 and published here in full — module markdown, dated
-    briefs, the claims ledger, and the assessment specification, rendered
-    directly from the
-    <a href={SITE.repo}>public repository</a>.
+    The AI-SDLC Institute equips practitioners — CTOs, innovators, and policy
+    architects — with frameworks, credentials, and structured tools for
+    governing AI systems. Governance here is not checkbox compliance; it is
+    stewardship that is certified, systematized, and scalable.
   </p>
 
+  <h2>Three pillars</h2>
   <p>
-    <a href="/course/"><strong>Start the course &rarr;</strong></a>
+    We organize the work into three pillars, each rooted in systems thinking:
+  </p>
+  <ul>
+    <li>
+      <strong>AI Leadership</strong> — Mission, purpose, and focus: align each
+      initiative with human values and clear accountability.
+    </li>
+    <li>
+      <strong>IRB Certification</strong> — Prepare, train, and execute: the
+      open {SITE.courseName} course and the governed {SITE.credential} credential.
+    </li>
+    <li>
+      <strong>SDLC Execution</strong> — Plan, build, and scale: the public
+      <a href="/sops/">AI-SDLC SOP corpus</a> that operationalizes gated governance.
+    </li>
+  </ul>
+
+  <p>
+    <a href={courseHome()}><strong>Start the course &rarr;</strong></a>
+    {' · '}
+    <a href="/courses/">All courses</a>
+    {' · '}
+    <a href="/sops/">SOP corpus</a>
   </p>
 
   <h2>The credential</h2>
@@ -36,5 +60,6 @@ import { SITE } from '../lib/course';
     <li><a href="/briefs/">Briefs</a> — dated records, immutable once published.</li>
     <li><a href="/claims/">Claims ledger</a> — public claims tracked to resolution.</li>
     <li><a href="/about/">About the Institute</a></li>
+    <li><a href="/privacy/">Privacy</a></li>
   </ul>
 </Base>

@@ -1,20 +1,12 @@
 // Remark plugin: map repository-relative links inside rendered markdown to
-// site routes. Content files are never modified — this is renderer-side
-// path mapping only (work order §2: everything outside site/ is render-only).
-//
-// Rules (documented in site/CONTENT-MAP.md):
-//   courses/<course>/assets/<rest>            -> /assets/<rest>
-//   courses/<course>/modules/<NN-m>/<NN-i>.md -> /course/<m>/<i>/
-//   briefs/<date-name>.md                     -> /briefs/<date-name>/
-//   briefs/README.md                          -> /briefs/
-//   CLAIMS.md                                 -> /claims/
-//   assessment/SPEC.md                        -> /assessment/
-//   anything else in-repo                     -> GitHub blob URL (never 404)
+// site routes. Content files are never modified — renderer-side path mapping
+// only (work order §2). Course item routes use /courses/<slug>/… (A2.1).
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const REPO_ROOT = fileURLToPath(new URL('../../..', import.meta.url));
-const COURSE_PREFIX = 'courses/ai-irb-governance-certification/';
+const COURSE_SLUG = 'ai-irb-governance-certification';
+const COURSE_PREFIX = `courses/${COURSE_SLUG}/`;
 const REPO_BLOB = 'https://github.com/AISDLC/curriculum/blob/main/';
 
 const stripOrdinal = (name) => name.replace(/^\d+-/, '');
@@ -24,9 +16,11 @@ function mapRepoPath(repoPath) {
     return '/assets/' + repoPath.slice((COURSE_PREFIX + 'assets/').length);
   }
   const item = repoPath.match(
-    /^courses\/ai-irb-governance-certification\/modules\/([^/]+)\/([^/]+)\.md$/,
+    new RegExp(`^courses/${COURSE_SLUG}/modules/([^/]+)/([^/]+)\\.md$`),
   );
-  if (item) return `/course/${stripOrdinal(item[1])}/${stripOrdinal(item[2])}/`;
+  if (item) {
+    return `/courses/${COURSE_SLUG}/${stripOrdinal(item[1])}/${stripOrdinal(item[2])}/`;
+  }
   if (repoPath === 'briefs/README.md') return '/briefs/';
   const brief = repoPath.match(/^briefs\/([^/]+)\.md$/);
   if (brief) return `/briefs/${brief[1]}/`;
@@ -35,12 +29,28 @@ function mapRepoPath(repoPath) {
   return REPO_BLOB + repoPath;
 }
 
-function rewriteUrl(url, sourceDir) {
+function rewriteUrl(url, sourceDir, filePath) {
   if (/^(https?:|mailto:|#|\/|data:)/.test(url)) return url;
+  // Already-rewritten legacy site paths from an earlier route table — fix up.
+  if (url.startsWith('/course/')) {
+    return `/courses/${COURSE_SLUG}/${url.slice('/course/'.length)}`;
+  }
   const [target, fragment] = url.split('#');
+  // Prefer resolving against the real file path; content-layer loaders
+  // sometimes give a basename-only path — fall back to scanning the URL.
   const resolved = path.resolve(sourceDir, target);
-  const repoPath = path.relative(REPO_ROOT, resolved).split(path.sep).join('/');
-  if (repoPath.startsWith('..')) return url; // outside the repo: leave as-is
+  let repoPath = path.relative(REPO_ROOT, resolved).split(path.sep).join('/');
+  if (repoPath.startsWith('..') || repoPath.startsWith('site/')) {
+    // Try matching a courses/…/modules/… path embedded in the relative URL.
+    const embedded = target.replace(/\\/g, '/').match(
+      /courses\/ai-irb-governance-certification\/modules\/[^)#]+/,
+    );
+    if (embedded) repoPath = embedded[0];
+    else {
+      // Last resort: if the link is already a site path under /courses/, keep it.
+      return url;
+    }
+  }
   return mapRepoPath(repoPath) + (fragment ? `#${fragment}` : '');
 }
 
@@ -57,9 +67,8 @@ export default function remarkRewriteLinks() {
         (node.type === 'link' || node.type === 'image' || node.type === 'definition') &&
         typeof node.url === 'string'
       ) {
-        node.url = rewriteUrl(node.url, sourceDir);
+        node.url = rewriteUrl(node.url, sourceDir, file.path);
       }
-      // Raw HTML lines (the exempt <audio> embeds) carry relative asset paths.
       if (node.type === 'html' && typeof node.value === 'string') {
         node.value = node.value.replace(/(\.\.\/)+assets\//g, '/assets/');
       }

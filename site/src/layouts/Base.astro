@@ -9,9 +9,11 @@ interface Props {
   description?: string;
   /** Course pages carry the CC BY-SA 4.0 footer notice (work order §3). */
   courseFooter?: boolean;
+  /** SOP corpus pages carry the upstream CC BY-SA notice (A2.2). */
+  sopsFooter?: boolean;
 }
 
-const { title, description, courseFooter = false } = Astro.props;
+const { title, description, courseFooter = false, sopsFooter = false } = Astro.props;
 const pageTitle = title === SITE.name ? title : `${title} — ${SITE.name}`;
 ---
 
@@ -28,7 +30,8 @@ const pageTitle = title === SITE.name ? title : `${title} — ${SITE.name}`;
     <header class="site-header">
       <a class="brand" href="/">{SITE.name}</a>
       <nav>
-        <a href="/course/">Course</a>
+        <a href="/courses/">Courses</a>
+        <a href="/sops/">SOPs</a>
         <a href="/briefs/">Briefs</a>
         <a href="/claims/">Claims</a>
         <a href="/assessment/">Assessment</a>
@@ -49,8 +52,19 @@ const pageTitle = title === SITE.name ? title : `${title} — ${SITE.name}`;
           </p>
         )
       }
+      {
+        sopsFooter && (
+          <p>
+            SOP corpus pages are licensed under{' '}
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+            {' '}per the LICENSE at the pinned upstream SHA. Attribution: AI-SDLC Institute.
+          </p>
+        )
+      }
       <p>
         The <a href={SITE.repo}>repository</a> is the record; this site renders it.
+        {' · '}
+        <a href="/privacy/">Privacy</a>
       </p>
       <p>
         AI-IRB Governance Certification&trade;, CGAI&trade;, and AI-SDLC

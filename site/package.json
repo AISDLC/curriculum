@@ -5,8 +5,9 @@
   "type": "module",
   "description": "Static rendering of the AI-SDLC Institute curriculum repository (Protocol 3). The repository is the record; this site renders it.",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build && node scripts/copy-course-assets.mjs",
+    "dev": "node scripts/fetch-sops.mjs && astro dev",
+    "fetch-sops": "node scripts/fetch-sops.mjs",
+    "build": "node scripts/fetch-sops.mjs && astro build && node scripts/copy-course-assets.mjs",
     "check": "node scripts/check-site-links.mjs",
     "preview": "astro preview",
     "astro": "astro"

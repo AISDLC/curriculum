@@ -5,6 +5,7 @@
 // locally with `npm run preview`.
 import { defineConfig } from 'astro/config';
 import remarkRewriteLinks from './src/lib/remark-rewrite-links.mjs';
+import rehypeFixCourseRoutes from './src/lib/rehype-fix-course-routes.mjs';
 
 export default defineConfig({
   site: 'https://ai-sdlc.institute',
@@ -13,5 +14,6 @@ export default defineConfig({
   trailingSlash: 'always',
   markdown: {
     remarkPlugins: [remarkRewriteLinks],
+    rehypePlugins: [rehypeFixCourseRoutes],
   },
 });

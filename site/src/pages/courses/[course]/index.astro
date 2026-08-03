@@ -1,10 +1,18 @@
 ---
-// /course/ — module index from the directory structure (work order §4).
-// Module titles come from course.json structure; item titles from each
-// item's own body H1. Only visibility:"published" items are listed.
+// /courses/<slug>/ — course-1 home (Addendum 2, A2.1; renamed from /course/).
 import { getCollection } from 'astro:content';
-import Base from '../../layouts/Base.astro';
-import { SITE, listModules, stripOrdinal } from '../../lib/course';
+import Base from '../../../layouts/Base.astro';
+import {
+  SITE,
+  COURSE_SLUG,
+  listModules,
+  stripOrdinal,
+  courseItemHref,
+} from '../../../lib/course';
+
+export function getStaticPaths() {
+  return [{ params: { course: COURSE_SLUG } }];
+}
 
 const modules = listModules();
 const entries = (await getCollection('courseItems'))
@@ -23,7 +31,7 @@ const byModule = modules.map((m) => ({
     .map((e) => {
       const [dir, file] = e.id.split('/');
       return {
-        href: `/course/${stripOrdinal(dir)}/${stripOrdinal(file)}/`,
+        href: courseItemHref(stripOrdinal(dir), stripOrdinal(file)),
         title: titleOf(e.body),
         type: TYPE_LABEL[e.data.type],
       };
@@ -38,11 +46,14 @@ const itemCount = entries.length;
   description="Module index of the AI-IRB Governance Certification course, rendered from the repository."
   courseFooter={true}
 >
+  <nav class="item-meta">
+    <a href="/courses/">Courses</a> &rsaquo; {SITE.courseName}
+  </nav>
   <h1>{SITE.courseName}</h1>
   <p class="lede">{SITE.tagline}</p>
   <p>
     {modules.length} modules &middot; {itemCount} items, rendered from the
-    <a href={`${SITE.repo}/tree/main/courses/ai-irb-governance-certification`}>repository</a>.
+    <a href={`${SITE.repo}/tree/main/courses/${COURSE_SLUG}`}>repository</a>.
     Audio lessons are served as plain MP3 files; chapter materials as PDF/DOCX.
   </p>
 

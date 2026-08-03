@@ -1,0 +1,24 @@
+---
+// /courses/ — published course index (Addendum 2, A2.1).
+// Course 2 is structure-only in v1: may note "in preparation" without claims.
+import Base from '../../layouts/Base.astro';
+import { SITE, COURSE_SLUG, courseHome } from '../../lib/course';
+---
+
+<Base title="Courses" description="Open courses published by the AI-SDLC Institute.">
+  <h1>Courses</h1>
+  <p class="lede">Open to study. The credential is what we govern.</p>
+
+  <ul>
+    <li>
+      <a href={courseHome()}><strong>{SITE.courseName}</strong></a>
+      — the complete course, rendered from
+      <code>courses/{COURSE_SLUG}/</code> in the
+      <a href={`${SITE.repo}/tree/main/courses/${COURSE_SLUG}`}>repository</a>.
+    </li>
+  </ul>
+
+  <p>
+    A second course is in preparation. It is not yet published on this site.
+  </p>
+</Base>
