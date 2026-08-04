@@ -8,10 +8,11 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 export const REPO_ROOT = fileURLToPath(new URL('../../..', import.meta.url));
-export const COURSE_DIR = path.join(
-  REPO_ROOT,
-  'courses/ai-irb-governance-certification',
-);
+/** Stable course-1 slug (Addendum 2, A2.1): derived from the course title /
+ * directory name `ai-irb-governance-certification`. Recorded in CONTENT-MAP.md. */
+export const COURSE_SLUG = 'ai-irb-governance-certification';
+
+export const COURSE_DIR = path.join(REPO_ROOT, 'courses', COURSE_SLUG);
 export const MODULES_DIR = path.join(COURSE_DIR, 'modules');
 
 export const SITE = {
@@ -20,8 +21,18 @@ export const SITE = {
   repo: 'https://github.com/AISDLC/curriculum',
   tagline: 'Free to study. The credential is what we govern.',
   courseName: 'AI-IRB Governance Certification\u2122',
+  courseSlug: COURSE_SLUG,
   credential: 'CGAI\u2122',
 } as const;
+
+/** Course-1 home path under the multi-course route table (A2.1). */
+export function courseHome(): string {
+  return `/courses/${COURSE_SLUG}/`;
+}
+
+export function courseItemHref(moduleSlug: string, itemSlug: string): string {
+  return `/courses/${COURSE_SLUG}/${moduleSlug}/${itemSlug}/`;
+}
 
 /** Strip the two-digit ordinal prefix used by module dirs and item files. */
 export function stripOrdinal(name: string): string {

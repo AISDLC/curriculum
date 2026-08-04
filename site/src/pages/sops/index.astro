@@ -1,0 +1,84 @@
+---
+// /sops/ — SOP corpus index (Addendum 2, A2.2).
+import { existsSync, readFileSync } from 'node:fs';
+import path from 'node:path';
+import Base from '../../layouts/Base.astro';
+import {
+  listSops,
+  PINNED_SOPS_SHA,
+  SOPS_DIR,
+  SOPS_REPO,
+  readSopsLicense,
+  sopsBlobUrl,
+} from '../../lib/sops';
+
+const sops = listSops();
+const license = readSopsLicense();
+const isCcBySa =
+  /Attribution-ShareAlike 4\.0 International/i.test(license) ||
+  /CC BY-SA 4\.0/i.test(license);
+
+if (!isCcBySa) {
+  throw new Error(
+    'A2.2 STOP: LICENSE at pin is not clearly CC BY-SA 4.0 — raise in PR; do not render.',
+  );
+}
+
+const readmePath = path.join(SOPS_DIR, 'README.md');
+let readmeLead = '';
+if (existsSync(readmePath)) {
+  const raw = readFileSync(readmePath, 'utf8');
+  // First prose paragraph after the H1, without emoji chrome.
+  readmeLead =
+    raw
+      .replace(/^# .+$/m, '')
+      .replace(/[\u{1F300}-\u{1FAFF}]/gu, '')
+      .split(/^## /m)[0]
+      ?.replace(/\s+/g, ' ')
+      .trim() ?? '';
+}
+---
+
+<Base
+  title="AI-SDLC SOPs™"
+  description="Standard Operating Procedures for the AI-IRB governed AI-SDLC, rendered from the pinned public corpus."
+>
+  <h1>AI-SDLC SOPs™</h1>
+  <p class="lede">
+    {sops.length} procedures in the public corpus, pinned at{' '}
+    <code>{PINNED_SOPS_SHA.slice(0, 7)}</code>.
+  </p>
+
+  <p class="item-meta">
+    {`Source: ${SOPS_REPO}@${PINNED_SOPS_SHA.slice(0, 7)} — sops/`}
+    {' · '}
+    <a href={`https://github.com/${SOPS_REPO}/tree/${PINNED_SOPS_SHA}/sops`}>browse at pin</a>
+  </p>
+
+  <aside class="status-banner">
+    Licensed under{' '}
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+    {' '}as stated in the{' '}
+    <a href={sopsBlobUrl('LICENSE')}>LICENSE</a> at this pin. Attribution:
+    AI-SDLC Institute / {SOPS_REPO}. This site is a rendering of the pinned
+    tree; the repository is the record. Diagrams and lesson-plans in the
+    upstream repository are not rendered here (Addendum 2, A2.1/A2.4).
+  </aside>
+
+  {readmeLead && <p>{readmeLead}</p>}
+
+  <h2>Procedures ({sops.length})</h2>
+  <ol>
+    {
+      sops.map((s) => (
+        <li>
+          <a href={`/sops/${s.slug}/`}>{s.title}</a>
+          <small>
+            {' '}
+            — <code>{s.filename}</code>
+          </small>
+        </li>
+      ))
+    }
+  </ol>
+</Base>

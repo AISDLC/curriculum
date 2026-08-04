@@ -1,50 +1,66 @@
 ---
-// /about/ — short institute page from README.md facts only, plus the
-// repository's own LICENSE and TRADEMARKS.md. No new claims (work
-// order §4, §7).
+// /about/ — institutional positioning from the merged capture (A1.3/A1.4)
+// plus LICENSE / TRADEMARKS facts. No new factual claims.
 import Base from '../../layouts/Base.astro';
-import { SITE } from '../../lib/course';
+import { SITE, courseHome, COURSE_SLUG } from '../../lib/course';
 ---
 
-<Base title="About" description="About the AI-SDLC Institute's open curriculum repository.">
-  <h1>About</h1>
+<Base title="About" description="About the AI-SDLC Institute.">
+  <h1>About the Institute</h1>
 
   <p>
-    The AI-SDLC Institute publishes its open curriculum and governance
-    records in a public repository:
-    <a href={SITE.repo}>github.com/AISDLC/curriculum</a>. This site is a
-    static rendering of that repository — the repository is the record.
+    Where AI governance, ethics, and risk management converge so that AI systems
+    can be developed and operated responsibly.
   </p>
 
-  <h2>The open course</h2>
   <p>
-    The complete <a href="/course/">{SITE.courseName} course</a> is available
-    in the repository as a source-faithful package: human-readable Markdown
-    and a normalized machine-readable course model, 20 quizzes with all 200
-    questions, answer keys, and explanations, and the original audio, PDF,
-    DOCX, and image assets with SHA-256 checksums. Validate the course export
-    with <code>node scripts/verify-course.mjs</code>.
+    We are the AI-SDLC Institute. The open curriculum and governance records are
+    published in a public repository —
+    <a href={SITE.repo}>github.com/AISDLC/curriculum</a> — and this site is a
+    static rendering of that repository. The repository is the record.
   </p>
+
+  <h2>Why the Institute exists</h2>
+  <p>
+    Unbridled AI deployment needs a cross-disciplinary approach that bridges
+    technology, law, ethics, business, and human oversight. The Institute&rsquo;s
+    model keeps the human as Chair, with AI as Co-Principal Investigator and
+    Principal Investigator — neither intelligence dominates; both inform, refine,
+    and challenge one another in a continuous loop of alignment.
+  </p>
+  <p>
+    In traditional oversight, an Institutional Review Board exists in part to
+    know when to end a study — not as a restriction alone, but as the condition
+    that lets a successful protocol scale. Governance does not merely slow
+    innovation; it is the gateway to acceleration when the evidence warrants it.
+  </p>
+
+  <h2>What we publish</h2>
+  <ul>
+    <li>
+      The open <a href={courseHome()}>{SITE.courseName}</a> course
+      (<code>courses/{COURSE_SLUG}/</code>), free to study under CC&nbsp;BY-SA&nbsp;4.0.
+    </li>
+    <li>
+      The public <a href="/sops/">AI-SDLC SOP corpus</a>, rendered from a pinned
+      commit of the upstream repository.
+    </li>
+    <li>
+      Dated <a href="/briefs/">briefs</a>, the <a href="/claims/">claims ledger</a>,
+      and the <a href="/assessment/">assessment specification</a> for the
+      {SITE.credential} credential.
+    </li>
+  </ul>
 
   <h2>License and trademarks</h2>
   <p>
-    Course materials are licensed under
+    Course materials in this repository are licensed under
     <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons
-    BY-SA 4.0</a> (<a href={`${SITE.repo}/blob/main/LICENSE`}>LICENSE</a>):
-    free to copy, adapt, teach, and redistribute with attribution. The license
-    covers copyright in the materials; it does not grant trademark rights.
-    CGAI&trade;, AI-IRB Governance Certification&trade;, and AI-SDLC
+    BY-SA 4.0</a> (<a href={`${SITE.repo}/blob/main/LICENSE`}>LICENSE</a>).
+    The license covers copyright in the materials; it does not grant trademark
+    rights. CGAI&trade;, AI-IRB Governance Certification&trade;, and AI-SDLC
     Institute&trade; are trademarks of the Institute, and CGAI&trade;
     credentials are issued exclusively by the Institute (see
     <a href={`${SITE.repo}/blob/main/TRADEMARKS.md`}>TRADEMARKS.md</a>).
-  </p>
-
-  <h2>Records</h2>
-  <p>
-    <a href="/briefs/">Briefs</a> are dated records, committed the day they
-    are written and never rewritten; corrections accrue as later dated briefs.
-    The <a href="/claims/">claims ledger</a> tracks public claims to
-    resolution, append-only. The <a href="/assessment/">assessment
-    specification</a> is proposed-normative pending council ratification.
   </p>
 </Base>

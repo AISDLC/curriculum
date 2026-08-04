@@ -1,6 +1,6 @@
 # Protocol 3 M3 — build the site on push to main and deploy to GitHub Pages.
-# Shape per the ratified work order: configure-pages -> upload-pages-artifact
-# -> deploy-pages, minimal permissions, concurrency group.
+# Addendum 2: also check out AISDLC/AI-SDLC-SOPs at PINNED_SOPS_SHA into
+# .sops-src/ (build-only; never committed).
 name: Deploy site to GitHub Pages
 
 on:
@@ -17,6 +17,9 @@ concurrency:
 
 env:
   ASTRO_TELEMETRY_DISABLED: '1'
+  # Single pin (Addendum 2, A2.2). Advancing requires a PR that changes this
+  # value, site/src/lib/sops.ts, and site/scripts/fetch-sops.mjs together.
+  PINNED_SOPS_SHA: '36923892b4e6f514489d849a7fc0915fbfbfbc1f'
 
 jobs:
   build:
@@ -26,15 +29,22 @@ jobs:
       pages: write
     steps:
       - uses: actions/checkout@v4
+      - name: Checkout AI-SDLC-SOPs at pin
+        uses: actions/checkout@v4
+        with:
+          repository: AISDLC/AI-SDLC-SOPs
+          ref: ${{ env.PINNED_SOPS_SHA }}
+          path: .sops-src
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
           cache-dependency-path: site/package-lock.json
       - name: Build site
+        # fetch-sops is a no-op when .sops-src is already at the pin
         run: npm ci --no-audit --no-fund && npm run build
         working-directory: site
-      - name: Check site (links, zero JS, no external resources, briefs byte-identity)
+      - name: Check site (links, zero JS, SOPs count, A2.4)
         run: npm run check
         working-directory: site
       - uses: actions/configure-pages@v5

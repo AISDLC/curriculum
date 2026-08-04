@@ -1,0 +1,43 @@
+---
+// /sops/<sop-slug>/ — one SOP per page (Addendum 2, A2.2).
+import { readFileSync } from 'node:fs';
+import Base from '../../layouts/Base.astro';
+import { renderMarkdown } from '../../lib/render-markdown';
+import {
+  listSops,
+  PINNED_SOPS_SHA,
+  SOPS_REPO,
+  sopsBlobUrl,
+  sopsSourceLine,
+} from '../../lib/sops';
+
+export function getStaticPaths() {
+  return listSops().map((s) => ({
+    params: { slug: s.slug },
+    props: { sop: s },
+  }));
+}
+
+const { sop } = Astro.props;
+const raw = readFileSync(sop.absPath, 'utf8');
+const html = await renderMarkdown(raw);
+---
+
+<Base title={sop.title} description={`SOP from ${SOPS_REPO} at ${PINNED_SOPS_SHA.slice(0, 7)}.`}>
+  <nav class="item-meta">
+    <a href="/sops/">SOPs</a> &rsaquo; {sop.filename}
+    &middot; <a href={sopsBlobUrl(sop.path)}>source at pin</a>
+  </nav>
+
+  <p class="item-meta">{sopsSourceLine(sop.path)}</p>
+
+  <aside class="status-banner">
+    Licensed under{' '}
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+    {' '}(<a href={sopsBlobUrl('LICENSE')}>LICENSE</a> at{' '}
+    <code>{PINNED_SOPS_SHA.slice(0, 7)}</code>). Attribution: AI-SDLC Institute
+    / {SOPS_REPO}.
+  </aside>
+
+  <div class="sop-body" set:html={html} />
+</Base>
