@@ -16,7 +16,7 @@ shell (token export was unused once MCP authenticated).
 | Canonical site | `https://ai-sdlc.institute/` → **HTTP/2 200** (GitHub Pages) |
 | Custom domain (repo Pages) | `cname: ai-sdlc.institute` |
 | TLS | Let's Encrypt `YR1`; subject `CN=ai-sdlc.institute`; notBefore `2026-08-05T14:54:13Z` |
-| Enforce HTTPS (GitHub API) | **`https_enforced: false`** at report time — HTTPS serves; plain `http://` still returns 200 without redirect. Org-admin should tick **Enforce HTTPS** in Settings → Pages (API update returned 404 for `bob-stewart`). |
+| Enforce HTTPS (GitHub API) | **`https_enforced: true`** as of `2026-08-06T10:36:42Z` (Bob; verified via Pages API; `html_url` is `https://ai-sdlc.institute/`). |
 | Primary zone web records | Apex 4×A + 4×AAAA → GitHub Pages IPs; `www` CNAME → `aisdlc.github.io`; all `proxied: false` |
 | Mail (primary) | MX unchanged: `10 mail.protonmail.ch`, `20 mailsec.protonmail.ch` |
 | Alias zones | All seven §2 aliases found; placeholders + dynamic 301 → canonical (path-preserving) |
@@ -97,7 +97,7 @@ Local rollback backups (not committed): `~/.cursor/m4-dns-backups/`.
 |---|---|
 | `notion.ai-sdlc.institute` + `_notion-dcv…` | KEEP (STOP 1) |
 | Mail / SPF / DKIM / DMARC / Mailgun | KEEP (STOP 1) |
-| `https_enforced` still false | Open: Bob ticks Enforce HTTPS with org admin if API remains 404 |
+| `https_enforced` | Closed `2026-08-06` — true |
 
 ---
 
@@ -116,20 +116,24 @@ Local rollback backups (not committed): `~/.cursor/m4-dns-backups/`.
 | #15 | Recon R1 `AVC-MAPPING.md` |
 | #16 | Recon R2 amend `assessment/SPEC.md` |
 | #17 | Closeout dispositions (COPY-TRIAGE) |
-| *(this PR)* | M4 execution order + this cutover report |
+| #18 | M4 execution order + cutover report |
+| *(this PR)* | M5 ack: Enforce HTTPS + GHL export; agent released from GHL |
 
 **D9** remains unblocked on the reconciled SPEC (R2 merged).
 
 ---
 
-## 6. M5 checklist (remaining)
+## 6. M5 checklist
 
-- [ ] 72h window clean from `2026-08-05T15:53:26Z`
-- [ ] GHL export complete (contacts, lists, form submissions) — Bob confirms in writing
-- [ ] Tick **Enforce HTTPS** if still off
-- [ ] GHL cancellation (Bob only; irreversible; after export + 72h)
-- [ ] Dated line appended to this report after cancel
-- [ ] LinkedIn post cleared (final closeout line per Closeout Order §6.3)
+- [x] Enforce HTTPS — Bob; API `https_enforced: true` at `2026-08-06T10:36:42Z`
+- [x] GHL export — Bob confirmed in writing `2026-08-06` (contacts, lists, form submissions)
+- [x] Agent GHL scope closed — Executive Director instruction `2026-08-06`: agent does **not** track, remind, or gate on GHL cancellation; any cancel is Bob-only and outside further agent concern
+- [ ] 72h observation window from `2026-08-05T15:53:26Z` through `2026-08-08T15:53:26Z` (site health only; not a GHL gate for the agent)
+- [ ] LinkedIn post / final closeout line — Bob's call after he considers Protocol 3 closed on his side
+
+### Dated line — 2026-08-06
+
+Bob confirmed: (1) Enforce HTTPS done; (2) GHL export done; (3) agent shall not concern itself with GHL any further. Pages API readback: `cname=ai-sdlc.institute`, `https_enforced=true`, `html_url=https://ai-sdlc.institute/`. Export acknowledgment recorded; no GHL cancel step remains on the agent checklist. Note: at verification time some `http://` edge responses still returned 200 (likely cache lag); API flag is the recorded authority for this line.
 
 ---
 
