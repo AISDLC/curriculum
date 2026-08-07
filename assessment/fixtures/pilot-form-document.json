@@ -1,0 +1,6 @@
+{
+  "$comment": "FIXTURE PILOT FORM DOCUMENT — not for candidate administration. Zero scored items. Canonical bytes of this file are hashed for cgai-form-fixture-001.",
+  "form_id": "cgai-form-fixture-001",
+  "schema": "cgai/pilot-form-document.v1",
+  "items": []
+}

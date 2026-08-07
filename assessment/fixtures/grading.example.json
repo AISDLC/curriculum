@@ -1,0 +1,16 @@
+{
+  "$id": "cgai/grading.v1",
+  "$comment": "FIXTURE — fake graders and scores; not a real grading",
+  "submission_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "attestation_ref": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "prompt": {
+    "path": "assessment/fixtures/grading.example.json",
+    "commit": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "rubric_version": "cgai-spec-d9",
+  "graders": ["did:exo:fixture:grader-001"],
+  "scores": { "D1": 0, "D2": 0, "D3": 0, "D4": 0, "D5": 0 },
+  "decision": "fail",
+  "receipt_id": "FIXTURE_RECEIPT_ID",
+  "graded_at": "2026-08-06T00:00:00Z"
+}
