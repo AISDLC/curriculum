@@ -1,0 +1,21 @@
+{
+  "$id": "cgai/attestation.v1",
+  "$comment": "FIXTURE — fake DIDs and hashes; not a real candidate attestation",
+  "candidate_did": "did:exo:fixture:candidate-001",
+  "course_version": {
+    "tag": "fixture",
+    "commit": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "submission_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "ai_assistance": {
+    "level": "none",
+    "disclosure": "FIXTURE: no tools used"
+  },
+  "statements": [
+    "The submitted work reflects my own reasoning.",
+    "All AI assistance is disclosed above.",
+    "I understand false attestation is grounds for revocation."
+  ],
+  "signature": "FIXTURE_SIGNATURE",
+  "signed_at": "2026-08-06T00:00:00Z"
+}
