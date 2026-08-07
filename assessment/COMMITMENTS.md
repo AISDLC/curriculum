@@ -9,7 +9,7 @@ Runbook: [`docs/d9-credentialling/SEALED-FORM-RUNBOOK.md`](../docs/d9-credential
 
 | form_id | sha256 | item_count | committed_at (UTC) | window opens | window closes | disposition | receipt_id | notes |
 |---|---|---|---|---|---|---|---|---|
-| *(none yet — D9.3 appends the first row)* | | | | | | | | |
+| cgai-form-fixture-001 | 558c481932594680a0fd67ca19258828bc0da141d1c3426b0b1ae64906bd499a | 0 | 2026-08-07T01:43:40Z | 2026-08-07T01:43:40Z | 2026-08-07T01:43:40Z | sealed | | FIXTURE pilot — hash of `assessment/fixtures/pilot-form-document.json`; not for candidate administration; no AVC receipt yet |
 
 ## Schema notes
 

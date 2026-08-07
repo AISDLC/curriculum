@@ -1,16 +1,16 @@
 {
   "$id": "cgai/sealed-form.v1",
-  "$comment": "FIXTURE — profile example; sha256 below is of pilot-form-document.json when computed for D9.3",
+  "$comment": "FIXTURE — profile example; sha256 is of assessment/fixtures/pilot-form-document.json (cgai-form-fixture-001)",
   "form_id": "cgai-form-fixture-001",
-  "sha256": "REPLACE_WITH_PILOT_DOCUMENT_SHA256",
+  "sha256": "558c481932594680a0fd67ca19258828bc0da141d1c3426b0b1ae64906bd499a",
   "generated_from": {
     "bank_version": "fixture-bank-none"
   },
   "item_count": 0,
-  "committed_at": "2026-08-06T00:00:00Z",
+  "committed_at": "2026-08-07T01:43:40Z",
   "window": {
-    "opens": "2026-08-06T00:00:00Z",
-    "closes": "2026-08-07T00:00:00Z"
+    "opens": "2026-08-07T01:43:40Z",
+    "closes": "2026-08-07T01:43:40Z"
   },
   "disposition": "sealed"
 }
